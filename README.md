@@ -1,4 +1,4 @@
-# Arshia pakdaman's Portfolio
+# My's Portfolio
 
 This repository contains the source code for Arshia pakdaman's personal portfolio website. The website showcases Arshia's skills, projects, and contact information.
 
