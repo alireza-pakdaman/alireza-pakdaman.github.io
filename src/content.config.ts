@@ -20,7 +20,7 @@ const projects = defineCollection({
       /** Replaces the gradient on the project page, and on the home page for the first project. */
       poster: image().optional(),
       posterAlt: z.string().default(''),
-      /** Replaces the gradient on the small card. */
+      /** Without words: on the small card, and in place of the poster on phones. */
       cardImage: image().optional(),
     }),
 });

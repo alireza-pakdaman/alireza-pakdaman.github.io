@@ -1,8 +1,8 @@
 ---
-import { Picture } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Poster from '../../components/Poster.astro';
 
 export async function getStaticPaths() {
   const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
@@ -29,29 +29,9 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
 
 <Base title={`${title} | Alireza Pakdaman`} description={tagline} ogSlug={`projects/${project.id}`}>
   <article class="project container" style={`--hue: ${hue}`}>
-    <p class="backlink"><a href="/#projects">← All projects</a></p>
+    <p class="backlink"><a href="/#projects">← All projects by Alireza Pakdaman</a></p>
 
     <header class="project-head">
-      {
-        poster ? (
-          <div class="project-poster" transition:name={`art-${project.id}`}>
-            <Picture
-              src={poster}
-              alt={posterAlt}
-              widths={[480, 800, 1200, 1600]}
-              sizes="(max-width: 46rem) calc(100vw - 2.5rem), 46rem"
-              formats={['avif']}
-              fallbackFormat="webp"
-              loading="eager"
-              fetchpriority="high"
-            />
-          </div>
-        ) : (
-          <div class="project-art" transition:name={`art-${project.id}`} aria-hidden="true">
-            <span class="project-glyph">{String(order).padStart(2, '0')}</span>
-          </div>
-        )
-      }
       <p class="mono-label">{year}{role ? ` · ${role}` : ''}</p>
       <h1 transition:name={`title-${project.id}`}>{title}</h1>
       <p class="lede">{tagline}</p>
@@ -72,6 +52,23 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
               </a>
             )}
           </p>
+        )
+      }
+      {
+        poster ? (
+          <div class="project-poster" transition:name={`art-${project.id}`}>
+            <Poster
+              project={project}
+              alt={posterAlt}
+              widths={[800, 1200, 1600]}
+              sizes="(max-width: 46rem) calc(100vw - 2.5rem), 46rem"
+              eager
+            />
+          </div>
+        ) : (
+          <div class="project-art" transition:name={`art-${project.id}`} aria-hidden="true">
+            <span class="project-glyph">{String(order).padStart(2, '0')}</span>
+          </div>
         )
       }
     </header>
@@ -116,6 +113,9 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
   }
 
   .backlink a {
+    display: inline-block;
+    padding-block: 0.6rem;
+    margin-block: -0.6rem;
     font-family: var(--font-mono);
     font-size: 0.85rem;
     text-decoration: none;
@@ -131,7 +131,7 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
     aspect-ratio: 21 / 7;
     border-radius: 16px;
     border: 1px solid var(--line);
-    margin-bottom: 1.8rem;
+    margin-top: 1.8rem;
     background:
       radial-gradient(120% 160% at 15% 0%, oklch(72% 0.14 var(--hue) / 0.55), transparent 60%),
       radial-gradient(130% 140% at 90% 110%, oklch(55% 0.16 calc(var(--hue) + 40) / 0.5), transparent 55%),
@@ -140,10 +140,9 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
   }
 
   .project-poster {
-    aspect-ratio: 16 / 10;
     border-radius: 16px;
     border: 1px solid var(--line);
-    margin-bottom: 1.8rem;
+    margin-top: 1.8rem;
     overflow: hidden;
     background: #0a0d13;
   }
@@ -151,8 +150,7 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
   .project-poster :global(img) {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
   }
 
   .project-glyph {

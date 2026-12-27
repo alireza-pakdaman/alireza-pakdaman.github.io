@@ -1,6 +1,6 @@
 ---
-import { Picture } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
+import Poster from './Poster.astro';
 
 interface Props {
   project: CollectionEntry<'projects'>;
@@ -15,14 +15,7 @@ const href = `/projects/${project.id}/`;
   {
     poster && (
       <a class="lead-art" href={href} tabindex="-1" aria-hidden="true" transition:name={`art-${project.id}`}>
-        <Picture
-          src={poster}
-          alt=""
-          widths={[480, 800, 1280, 1600]}
-          sizes="(max-width: 840px) calc(100vw - 2.5rem), 40rem"
-          formats={['avif']}
-          fallbackFormat="webp"
-        />
+        <Poster project={project} widths={[800, 1280, 1600]} sizes="(max-width: 840px) calc(100vw - 2.5rem), 40rem" />
       </a>
     )
   }
@@ -48,6 +41,7 @@ const href = `/projects/${project.id}/`;
           </a>
         )
       }
+      <a class="lead-more" href={href}>How it works →</a>
     </p>
   </div>
 </article>
@@ -114,6 +108,11 @@ const href = `/projects/${project.id}/`;
     margin-top: 0.4rem;
   }
 
+  .lead-more {
+    padding-block: 0.6rem;
+    font-size: 0.95rem;
+  }
+
   .lead-year {
     font-family: var(--font-mono);
     font-size: 0.78rem;
@@ -128,6 +127,12 @@ const href = `/projects/${project.id}/`;
 
     .lead-body {
       padding: 1.2rem 1.25rem 1.4rem;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .lead-art {
+      aspect-ratio: auto;
     }
   }
 </style>

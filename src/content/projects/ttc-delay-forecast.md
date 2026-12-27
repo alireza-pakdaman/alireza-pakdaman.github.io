@@ -12,6 +12,7 @@ linkLabel: 'Open the map'
 hue: 35
 poster: '../../assets/images/ttc-delay-forecast.webp'
 posterAlt: 'Map of every TTC route, coloured by its chance of a delay at 5 PM with 20 cm of snow'
+cardImage: '../../assets/images/ttc-delay-forecast-card.webp'
 ---
 
 The TTC, Toronto's public transit, logs its delays, and the city publishes them

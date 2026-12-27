@@ -1,0 +1,57 @@
+---
+// A project's poster. Its small print would be about 5 px high on a phone, so phones get the picture without words.
+import { getImage } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+  alt?: string;
+  widths: number[];
+  sizes: string;
+  eager?: boolean;
+}
+
+const { project, alt = '', widths, sizes, eager = false } = Astro.props;
+const { poster, cardImage } = project.data;
+
+const srcset = async (src: ImageMetadata, format: 'avif' | 'webp', w: number[], s: string) =>
+  (await getImage({ src, format, widths: w, sizes: s })).srcSet.attribute;
+
+const phone = cardImage && {
+  sizes: 'calc(100vw - 2.5rem)',
+  avif: await srcset(cardImage, 'avif', [480, 800, 1200], 'calc(100vw - 2.5rem)'),
+  webp: await srcset(cardImage, 'webp', [480, 800, 1200], 'calc(100vw - 2.5rem)'),
+  width: cardImage.width,
+  height: cardImage.height,
+};
+const wide = poster && {
+  avif: await srcset(poster, 'avif', widths, sizes),
+  webp: await srcset(poster, 'webp', widths, sizes),
+  src: (await getImage({ src: poster, format: 'webp', width: 1200 })).src,
+};
+---
+
+{
+  poster && wide && (
+    <picture>
+      {phone && (
+        <>
+          <source media="(max-width: 640px)" type="image/avif" srcset={phone.avif} sizes={phone.sizes} width={phone.width} height={phone.height} />
+          <source media="(max-width: 640px)" type="image/webp" srcset={phone.webp} sizes={phone.sizes} width={phone.width} height={phone.height} />
+        </>
+      )}
+      <source type="image/avif" srcset={wide.avif} sizes={sizes} />
+      <img
+        src={wide.src}
+        srcset={wide.webp}
+        sizes={sizes}
+        alt={alt}
+        width={poster.width}
+        height={poster.height}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        fetchpriority={eager ? 'high' : undefined}
+      />
+    </picture>
+  )
+}
