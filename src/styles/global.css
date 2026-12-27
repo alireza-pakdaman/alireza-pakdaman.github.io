@@ -179,10 +179,11 @@ kbd {
 }
 
 .section-head {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-  margin-bottom: 2.25rem;
+  margin-bottom: 2rem;
+}
+
+.section-head .mono-label {
+  margin: 0 0 0.3rem;
 }
 
 .section-head h2 {

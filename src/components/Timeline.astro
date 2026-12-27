@@ -10,7 +10,7 @@ import { experience } from '../data/profile';
         <div class="tl-content">
           <p class="tl-dates">
             {r.start} – {r.end}
-            {r.location && <span class="tl-loc"> · {r.location}</span>}
+            {r.location && <span class="tl-loc"><span class="tl-sep"> · </span>{r.location}</span>}
           </p>
           <h3 class="tl-title">
             {r.title} <span class="tl-org">@ {r.org}</span>
@@ -25,11 +25,17 @@ import { experience } from '../data/profile';
           )}
           {r.links && (
             <p class="tl-links">
-              {r.links.map((l) => (
-                <a href={l.href} target="_blank" rel="noopener">
-                  {l.label} <span aria-hidden="true">↗</span>
-                </a>
-              ))}
+              {r.links.map((l) =>
+                l.href.startsWith('/projects/') ? (
+                  <a href={l.href}>
+                    {l.label} <span aria-hidden="true">→</span>
+                  </a>
+                ) : (
+                  <a href={l.href} target="_blank" rel="noopener">
+                    {l.label} <span aria-hidden="true">↗</span>
+                  </a>
+                )
+              )}
             </p>
           )}
         </div>
@@ -151,5 +157,41 @@ import { experience } from '../data/profile';
 
   .tl-links a:hover {
     border-color: var(--accent);
+  }
+
+  @media (min-width: 841px) {
+    .tl-content {
+      display: grid;
+      grid-template-columns: 10.5rem 1fr;
+      column-gap: 2rem;
+    }
+
+    .tl-content > * {
+      grid-column: 2;
+    }
+
+    .tl-content > .tl-dates {
+      grid-column: 1;
+      grid-row: 1 / span 4;
+      margin-top: 0.3rem;
+    }
+
+    .tl-loc {
+      display: block;
+    }
+
+    .tl-sep {
+      display: none;
+    }
+
+    .tl-summary {
+      max-width: 68ch;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .tl-org {
+      display: block;
+    }
   }
 </style>
