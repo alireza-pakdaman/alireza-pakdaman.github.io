@@ -2,7 +2,7 @@ export const profile = {
   name: 'Alireza Pakdaman',
   headline: 'Software Engineer',
   tagline:
-    'Data analyst at Ontario Tech University, where I finish my computer science degree in April 2027. I built the generative AI for a live opera and the program that seats students at the test centre.',
+    'I built a TTC delay forecast, the program that seats students at Ontario Tech’s test centre, and the generative AI for a live opera. I’m a data analyst at the university, where I finish my computer science degree in April 2027.',
   location: 'Greater Toronto Area, Canada',
   email: 'alirezapakdaman23@gmail.com',
   github: 'https://github.com/alireza-pakdaman',
