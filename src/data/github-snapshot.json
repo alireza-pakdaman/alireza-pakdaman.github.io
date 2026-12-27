@@ -1,5 +1,67 @@
 [
   {
+    "name": "bot",
+    "description": null,
+    "language": "Python",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/bot",
+    "pushed_at": "2023-05-15T03:45:45Z",
+    "languages": {
+      "Python": 4787
+    }
+  },
+  {
+    "name": "sudoku",
+    "description": null,
+    "language": "Python",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/sudoku",
+    "pushed_at": "2022-07-05T12:06:28Z",
+    "languages": {
+      "Python": 10440
+    }
+  },
+  {
+    "name": "ttc-delay-forecast",
+    "description": "Map of which TTC subway lines, streetcars and buses are most likely to be delayed, for any hour of the next week",
+    "language": "Python",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/ttc-delay-forecast",
+    "pushed_at": "2026-12-27T23:50:56Z",
+    "languages": {
+      "Python": 81796,
+      "TypeScript": 78988,
+      "CSS": 21176,
+      "HTML": 1816,
+      "Dockerfile": 496
+    }
+  },
+  {
+    "name": "Environmental-Monitoring",
+    "description": "Arduino station for temperature, humidity and light, with a Python logger and an SVD of room readings",
+    "language": "Python",
+    "stargazers_count": 1,
+    "html_url": "https://github.com/alireza-pakdaman/Environmental-Monitoring",
+    "pushed_at": "2026-12-27T23:50:58Z",
+    "languages": {
+      "Python": 842,
+      "C++": 784
+    }
+  },
+  {
+    "name": "stock-forecast-app",
+    "description": "Flask app that charts a stock's price and forecasts it with Prophet, with PDF and CSV export",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/stock-forecast-app",
+    "pushed_at": "2026-12-27T07:10:19Z",
+    "languages": {
+      "HTML": 26111,
+      "Python": 25730,
+      "Dockerfile": 1375
+    }
+  },
+  {
     "name": "alireza-pakdaman",
     "description": "My GitHub profile page",
     "language": null,
@@ -14,7 +76,7 @@
     "language": "Astro",
     "stargazers_count": 1,
     "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman.github.io",
-    "pushed_at": "2026-08-07T06:14:19Z",
+    "pushed_at": "2026-12-27T08:24:01Z",
     "languages": {
       "Astro": 45151,
       "TypeScript": 34039,
@@ -34,18 +96,6 @@
     }
   },
   {
-    "name": "Environmental-Monitoring",
-    "description": "Arduino station that shows temperature, humidity and light on a display and logs them with Python",
-    "language": "C++",
-    "stargazers_count": 1,
-    "html_url": "https://github.com/alireza-pakdaman/Environmental-Monitoring",
-    "pushed_at": "2026-12-27T07:10:21Z",
-    "languages": {
-      "Python": 842,
-      "C++": 784
-    }
-  },
-  {
     "name": "hybrid_images",
     "description": "Tkinter program that merges two photos: you see one up close and the other from far away",
     "language": "Python",
@@ -58,54 +108,6 @@
     }
   },
   {
-    "name": "stock-forecast-app",
-    "description": "Flask app that charts a stock's price and forecasts it with Prophet, with PDF and CSV export",
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/stock-forecast-app",
-    "pushed_at": "2026-12-27T07:10:19Z",
-    "languages": {
-      "HTML": 26111,
-      "Python": 25730,
-      "Dockerfile": 1375
-    }
-  },
-  {
-    "name": "wall-e",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/wall-e",
-    "pushed_at": "2025-10-08T12:05:49Z",
-    "languages": {
-      "Python": 28024
-    }
-  },
-  {
-    "name": "hacking_tools",
-    "description": "develop and automate tools for hacking.",
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/hacking_tools",
-    "pushed_at": "2024-06-02T05:04:34Z",
-    "languages": {
-      "Python": 1003
-    }
-  },
-  {
-    "name": "WWW",
-    "description": "WWW",
-    "language": "TypeScript",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/WWW",
-    "pushed_at": "2023-11-02T03:12:37Z",
-    "languages": {
-      "TypeScript": 10066,
-      "CSS": 6597,
-      "HTML": 1721
-    }
-  },
-  {
     "name": "what-is-up-with-water",
     "description": null,
     "language": null,
@@ -113,121 +115,5 @@
     "html_url": "https://github.com/alireza-pakdaman/what-is-up-with-water",
     "pushed_at": "2026-12-27T06:38:43Z",
     "languages": {}
-  },
-  {
-    "name": "Image",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/Image",
-    "pushed_at": "2023-06-02T20:07:35Z",
-    "languages": {
-      "Python": 6424
-    }
-  },
-  {
-    "name": "data-Analysis",
-    "description": "machine learning and financing",
-    "language": "Jupyter Notebook",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/data-Analysis",
-    "pushed_at": "2023-05-21T03:22:55Z",
-    "languages": {
-      "Jupyter Notebook": 367511,
-      "Python": 649
-    }
-  },
-  {
-    "name": "algorithm-insights",
-    "description": "a repo for my teachings ",
-    "language": null,
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/algorithm-insights",
-    "pushed_at": "2023-05-26T20:38:03Z",
-    "languages": {}
-  },
-  {
-    "name": "javascript_project_unfinished",
-    "description": "some of the project that I have not finished ",
-    "language": "JavaScript",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/javascript_project_unfinished",
-    "pushed_at": "2023-05-20T03:45:18Z",
-    "languages": {
-      "JavaScript": 1791
-    }
-  },
-  {
-    "name": "r_stock",
-    "description": null,
-    "language": "R",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/r_stock",
-    "pushed_at": "2023-05-16T03:27:52Z",
-    "languages": {
-      "R": 1135
-    }
-  },
-  {
-    "name": "bot",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/bot",
-    "pushed_at": "2023-05-15T03:45:45Z",
-    "languages": {
-      "Python": 4787
-    }
-  },
-  {
-    "name": "harvard_uni_projects",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/harvard_uni_projects",
-    "pushed_at": "2022-07-24T10:15:18Z",
-    "languages": {
-      "Python": 13782
-    }
-  },
-  {
-    "name": "kotlin",
-    "description": null,
-    "language": null,
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/kotlin",
-    "pushed_at": "2022-07-05T12:55:43Z",
-    "languages": {}
-  },
-  {
-    "name": "sudoku",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/sudoku",
-    "pushed_at": "2022-07-05T12:06:28Z",
-    "languages": {
-      "Python": 10440
-    }
-  },
-  {
-    "name": "Image_processing",
-    "description": null,
-    "language": null,
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/Image_processing",
-    "pushed_at": "2022-03-07T05:18:46Z",
-    "languages": {}
-  },
-  {
-    "name": "hand_tracking",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/hand_tracking",
-    "pushed_at": "2022-03-07T07:45:31Z",
-    "languages": {
-      "Python": 879
-    }
   }
 ]
