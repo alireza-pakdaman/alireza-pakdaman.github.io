@@ -5,7 +5,8 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman",
-    "pushed_at": "2026-12-27T07:24:05Z"
+    "pushed_at": "2026-12-27T07:24:05Z",
+    "languages": {}
   },
   {
     "name": "alireza-pakdaman.github.io",
@@ -13,7 +14,13 @@
     "language": "Astro",
     "stargazers_count": 1,
     "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman.github.io",
-    "pushed_at": "2026-08-07T06:14:19Z"
+    "pushed_at": "2026-08-07T06:14:19Z",
+    "languages": {
+      "Astro": 45151,
+      "TypeScript": 34039,
+      "CSS": 8857,
+      "JavaScript": 319
+    }
   },
   {
     "name": "exam-seating",
@@ -21,7 +28,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/exam-seating",
-    "pushed_at": "2026-12-27T07:10:28Z"
+    "pushed_at": "2026-12-27T07:10:28Z",
+    "languages": {
+      "Python": 32555
+    }
   },
   {
     "name": "Environmental-Monitoring",
@@ -29,7 +39,11 @@
     "language": "C++",
     "stargazers_count": 1,
     "html_url": "https://github.com/alireza-pakdaman/Environmental-Monitoring",
-    "pushed_at": "2026-12-27T07:10:21Z"
+    "pushed_at": "2026-12-27T07:10:21Z",
+    "languages": {
+      "Python": 842,
+      "C++": 784
+    }
   },
   {
     "name": "hybrid_images",
@@ -37,7 +51,11 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/hybrid_images",
-    "pushed_at": "2026-12-27T07:10:23Z"
+    "pushed_at": "2026-12-27T07:10:23Z",
+    "languages": {
+      "Python": 34984,
+      "Jupyter Notebook": 14297
+    }
   },
   {
     "name": "stock-forecast-app",
@@ -45,7 +63,12 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/stock-forecast-app",
-    "pushed_at": "2026-12-27T07:10:19Z"
+    "pushed_at": "2026-12-27T07:10:19Z",
+    "languages": {
+      "HTML": 26111,
+      "Python": 25730,
+      "Dockerfile": 1375
+    }
   },
   {
     "name": "wall-e",
@@ -53,7 +76,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/wall-e",
-    "pushed_at": "2025-10-08T12:05:49Z"
+    "pushed_at": "2025-10-08T12:05:49Z",
+    "languages": {
+      "Python": 28024
+    }
   },
   {
     "name": "hacking_tools",
@@ -61,7 +87,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/hacking_tools",
-    "pushed_at": "2024-06-02T05:04:34Z"
+    "pushed_at": "2024-06-02T05:04:34Z",
+    "languages": {
+      "Python": 1003
+    }
   },
   {
     "name": "WWW",
@@ -69,7 +98,12 @@
     "language": "TypeScript",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/WWW",
-    "pushed_at": "2023-11-02T03:12:37Z"
+    "pushed_at": "2023-11-02T03:12:37Z",
+    "languages": {
+      "TypeScript": 10066,
+      "CSS": 6597,
+      "HTML": 1721
+    }
   },
   {
     "name": "what-is-up-with-water",
@@ -77,7 +111,8 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/what-is-up-with-water",
-    "pushed_at": "2026-12-27T06:38:43Z"
+    "pushed_at": "2026-12-27T06:38:43Z",
+    "languages": {}
   },
   {
     "name": "Image",
@@ -85,7 +120,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/Image",
-    "pushed_at": "2023-06-02T20:07:35Z"
+    "pushed_at": "2023-06-02T20:07:35Z",
+    "languages": {
+      "Python": 6424
+    }
   },
   {
     "name": "data-Analysis",
@@ -93,7 +131,11 @@
     "language": "Jupyter Notebook",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/data-Analysis",
-    "pushed_at": "2023-05-21T03:22:55Z"
+    "pushed_at": "2023-05-21T03:22:55Z",
+    "languages": {
+      "Jupyter Notebook": 367511,
+      "Python": 649
+    }
   },
   {
     "name": "algorithm-insights",
@@ -101,7 +143,8 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/algorithm-insights",
-    "pushed_at": "2023-05-26T20:38:03Z"
+    "pushed_at": "2023-05-26T20:38:03Z",
+    "languages": {}
   },
   {
     "name": "javascript_project_unfinished",
@@ -109,7 +152,10 @@
     "language": "JavaScript",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/javascript_project_unfinished",
-    "pushed_at": "2023-05-20T03:45:18Z"
+    "pushed_at": "2023-05-20T03:45:18Z",
+    "languages": {
+      "JavaScript": 1791
+    }
   },
   {
     "name": "r_stock",
@@ -117,7 +163,10 @@
     "language": "R",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/r_stock",
-    "pushed_at": "2023-05-16T03:27:52Z"
+    "pushed_at": "2023-05-16T03:27:52Z",
+    "languages": {
+      "R": 1135
+    }
   },
   {
     "name": "bot",
@@ -125,7 +174,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/bot",
-    "pushed_at": "2023-05-15T03:45:45Z"
+    "pushed_at": "2023-05-15T03:45:45Z",
+    "languages": {
+      "Python": 4787
+    }
   },
   {
     "name": "harvard_uni_projects",
@@ -133,7 +185,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/harvard_uni_projects",
-    "pushed_at": "2022-07-24T10:15:18Z"
+    "pushed_at": "2022-07-24T10:15:18Z",
+    "languages": {
+      "Python": 13782
+    }
   },
   {
     "name": "kotlin",
@@ -141,7 +196,8 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/kotlin",
-    "pushed_at": "2022-07-05T12:55:43Z"
+    "pushed_at": "2022-07-05T12:55:43Z",
+    "languages": {}
   },
   {
     "name": "sudoku",
@@ -149,7 +205,10 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/sudoku",
-    "pushed_at": "2022-07-05T12:06:28Z"
+    "pushed_at": "2022-07-05T12:06:28Z",
+    "languages": {
+      "Python": 10440
+    }
   },
   {
     "name": "Image_processing",
@@ -157,7 +216,8 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/Image_processing",
-    "pushed_at": "2022-03-07T05:18:46Z"
+    "pushed_at": "2022-03-07T05:18:46Z",
+    "languages": {}
   },
   {
     "name": "hand_tracking",
@@ -165,6 +225,9 @@
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/hand_tracking",
-    "pushed_at": "2022-03-07T07:45:31Z"
+    "pushed_at": "2022-03-07T07:45:31Z",
+    "languages": {
+      "Python": 879
+    }
   }
 ]

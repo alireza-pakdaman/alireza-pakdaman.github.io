@@ -31,7 +31,7 @@ fast.
 - **Accessibility as a feature:** full keyboard navigation, visible focus
   rings, `aria-live` announcements, and every animation gated behind
   `prefers-reduced-motion`.
-- **Build-time data:** the GitHub activity chart is a static SVG rendered at
-  deploy time from the GitHub API. Zero runtime requests, zero trackers.
+- **Build-time data:** the language chart is plain HTML, counted from the
+  GitHub API at deploy time. Zero runtime requests, zero trackers.
 
 The source is public, so check the repo to see how it's put together.

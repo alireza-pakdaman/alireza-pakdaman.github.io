@@ -8,6 +8,8 @@ export interface Repo {
   stargazers_count: number;
   html_url: string;
   pushed_at: string;
+  /** Bytes of code per language, as GitHub counts them. */
+  languages: Record<string, number>;
 }
 
 /**
@@ -17,27 +19,32 @@ export interface Repo {
 export async function getRepos(): Promise<{ repos: Repo[]; live: boolean }> {
   try {
     const token = import.meta.env.GITHUB_TOKEN ?? process.env.GITHUB_TOKEN;
-    const res = await fetch(
-      `https://api.github.com/users/${profile.githubUser}/repos?per_page=100&sort=updated`,
-      {
+    const get = async (url: string) => {
+      const res = await fetch(url, {
         headers: {
           Accept: 'application/vnd.github+json',
           ...(token ? { Authorization: `Bearer ${token}` } : {}),
         },
-      }
+      });
+      if (!res.ok) throw new Error(`GitHub API ${res.status}`);
+      return res.json();
+    };
+    const all = (await get(
+      `https://api.github.com/users/${profile.githubUser}/repos?per_page=100&sort=updated`
+    )) as (Repo & { fork: boolean; languages_url: string })[];
+    const repos = await Promise.all(
+      all
+        .filter((r) => !r.fork)
+        .map(async ({ name, description, language, stargazers_count, html_url, pushed_at, languages_url }) => ({
+          name,
+          description,
+          language,
+          stargazers_count,
+          html_url,
+          pushed_at,
+          languages: await get(languages_url),
+        }))
     );
-    if (!res.ok) throw new Error(`GitHub API ${res.status}`);
-    const all = (await res.json()) as (Repo & { fork: boolean })[];
-    const repos = all
-      .filter((r) => !r.fork)
-      .map(({ name, description, language, stargazers_count, html_url, pushed_at }) => ({
-        name,
-        description,
-        language,
-        stargazers_count,
-        html_url,
-        pushed_at,
-      }));
     if (repos.length === 0) throw new Error('empty response');
     return { repos, live: true };
   } catch {
@@ -45,15 +52,18 @@ export async function getRepos(): Promise<{ repos: Repo[]; live: boolean }> {
   }
 }
 
-export function languageStats(repos: Repo[], top = 6): { language: string; count: number }[] {
-  const counts = new Map<string, number>();
+/** Share of the code per language. Notebooks are left out, because most of their size is saved output. */
+export function languageStats(repos: Repo[], top = 6): { language: string; share: number }[] {
+  const bytes = new Map<string, number>();
   for (const r of repos) {
-    if (!r.language) continue;
-    counts.set(r.language, (counts.get(r.language) ?? 0) + 1);
+    for (const [language, n] of Object.entries(r.languages)) {
+      if (language !== 'Jupyter Notebook') bytes.set(language, (bytes.get(language) ?? 0) + n);
+    }
   }
-  const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
-  const head = sorted.slice(0, top).map(([language, count]) => ({ language, count }));
-  const rest = sorted.slice(top).reduce((sum, [, c]) => sum + c, 0);
-  if (rest > 0) head.push({ language: 'Other', count: rest });
+  const total = [...bytes.values()].reduce((sum, n) => sum + n, 0);
+  const sorted = [...bytes.entries()].sort((a, b) => b[1] - a[1]);
+  const head = sorted.slice(0, top).map(([language, n]) => ({ language, share: n / total }));
+  const rest = sorted.slice(top).reduce((sum, [, n]) => sum + n, 0);
+  if (rest > 0) head.push({ language: 'Other', share: rest / total });
   return head;
 }
