@@ -2,7 +2,7 @@
 title: 'Generative AI for Live Opera'
 tagline: 'Meladramma-AI: GAN and diffusion models generating vocal textures and stage visuals for a live opera production'
 year: '2025'
-role: 'Undergraduate R&D Scientist · Ontario Tech University'
+role: 'Undergraduate R&D Scientist'
 stack: ['Python', 'GANs', 'Diffusion models', 'Audio ML']
 featured: true
 order: 2

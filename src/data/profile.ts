@@ -44,7 +44,7 @@ export const experience: Role[] = [
     end: 'Oct 2025',
     location: 'Oshawa, ON',
     summary:
-      'Selected by Professor Carolyn (Bland) McGregor AM, Dean of the Faculty of Business and Information Technology, as sole developer of the generative-AI pipeline for “Meladramma-AI.” Built and trained the GAN and diffusion models behind its vocal textures and stage visuals, for a live premiere at the Regent Theatre in September 2025.',
+      'Sole developer of the generative-AI pipeline for “Meladramma-AI,” a live opera that premiered at the Regent Theatre in September 2025. Built and trained the GAN and diffusion models behind its vocal textures and stage visuals. Selected by Professor Carolyn (Bland) McGregor AM, Dean of the Faculty of Business and Information Technology.',
     tags: ['GANs', 'Diffusion models', 'Generative AI'],
     links: [
       {
