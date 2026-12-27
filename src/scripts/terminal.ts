@@ -81,7 +81,7 @@ async function run(raw: string) {
       break;
     case 'about':
       print('Alireza Pakdaman, software engineer.');
-      print('CS @ Ontario Tech (2027). Data analysis, C++, generative AI.');
+      print('CS @ Ontario Tech (April 2027). Data pipelines, Python, generative AI.');
       print('Currently: Data Analyst @ Ontario Tech University.');
       break;
     case 'projects':
@@ -89,7 +89,7 @@ async function run(raw: string) {
       print('open one with: open <slug>');
       break;
     case 'open': {
-      const p = data.projects.find((x) => x.slug === arg || x.slug.startsWith(arg));
+      const p = arg ? data.projects.find((x) => x.slug === arg || x.slug.startsWith(arg)) : undefined;
       if (p) {
         print(`opening ${p.slug}…`, 'term-ok');
         closeTerminal();
@@ -100,7 +100,7 @@ async function run(raw: string) {
       break;
     }
     case 'skills':
-      print('C++ · Python · TypeScript · R · SQL');
+      print('Python · SQL · R · Java · C++ · TypeScript');
       print('ML · GANs & diffusion · statistical analysis');
       print('React · Astro · Node.js');
       break;
