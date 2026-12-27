@@ -13,7 +13,8 @@ hue: 285
 ![Meladramma-AI production key art: a chrome robotic hand and a human hand each holding an apple, one natural and one rendered as glowing circuitry](../../assets/images/meladramma-ai.jpg)
 
 **Meladramma-AI** is a live opera production at Ontario Tech University that
-puts generative AI on the operatic stage. I built the AI that made it possible.
+puts generative AI on the operatic stage. I built the generative models behind
+its vocal textures and stage visuals.
 
 ## My role
 
