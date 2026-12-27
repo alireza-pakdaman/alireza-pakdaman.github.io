@@ -9,7 +9,7 @@ order: 6
 repo: 'https://github.com/alireza-pakdaman/Environmental-Monitoring'
 hue: 25
 poster: '../../assets/images/environmental-monitoring.webp'
-posterAlt: 'The station on a breadboard, next to a chart of office temperature over two days that is rebuilt from 5 of 90 components'
+posterAlt: 'The sensor station on a breadboard'
 cardImage: '../../assets/images/environmental-monitoring-card.webp'
 ---
 

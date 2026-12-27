@@ -9,7 +9,7 @@ order: 3
 repo: 'https://github.com/alireza-pakdaman/exam-seating'
 hue: 160
 poster: '../../assets/images/exam-seating.webp'
-posterAlt: 'Seating plan by kind of room at 4 PM on a made-up exam day, with 108 seats taken'
+posterAlt: 'Seating plan by kind of room on a made-up exam day'
 cardImage: '../../assets/images/exam-seating-card.webp'
 ---
 

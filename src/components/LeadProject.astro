@@ -58,13 +58,15 @@ const href = `/projects/${project.id}/`;
 <style>
   .lead {
     display: grid;
-    grid-template-columns: 1.45fr 1fr;
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
     overflow: hidden;
     margin-bottom: 1.4rem;
   }
 
   .lead-art {
     display: block;
+    /* Grows with a long text beside it, instead of cutting the text off. */
+    place-self: stretch;
     aspect-ratio: 16 / 10;
     background: #0a0d13;
   }
