@@ -7,10 +7,12 @@ stack: ['Python', 'GANs', 'Diffusion models', 'Audio ML']
 featured: true
 order: 2
 link: 'https://businessandit.ontariotechu.ca/fbit-xo/arts-and-humanities/meladramma-ai1.php'
+linkLabel: 'Production page'
 hue: 285
+poster: '../../assets/images/opera-generative-ai.webp'
+posterAlt: 'A chrome robot hand and a human hand, each holding an apple, one natural and one made of glowing circuits, from the artwork of the production'
+cardImage: '../../assets/images/opera-generative-ai-card.webp'
 ---
-
-![Meladramma-AI production key art: a chrome robotic hand and a human hand each holding an apple, one natural and one rendered as glowing circuitry](../../assets/images/meladramma-ai.jpg)
 
 **Meladramma-AI** is a live opera production at Ontario Tech University that
 puts generative AI on the operatic stage. I built the generative models behind

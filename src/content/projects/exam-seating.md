@@ -8,6 +8,9 @@ featured: true
 order: 3
 repo: 'https://github.com/alireza-pakdaman/exam-seating'
 hue: 160
+poster: '../../assets/images/exam-seating.webp'
+posterAlt: 'Seating plan by kind of room at 4 PM on a made-up exam day, with 108 seats taken'
+cardImage: '../../assets/images/exam-seating-card.webp'
 ---
 
 Students who need extra time, a private room or a special desk write their exams
@@ -26,4 +29,5 @@ where, and staff there have used it.
   schedule as a PDF.
 
 The public repository has the first version: fixed column names, 169 seats, no
-web page and no PDF.
+web page and no PDF. The picture shows its plan for a made-up day with 400
+students.

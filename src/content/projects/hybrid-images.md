@@ -8,12 +8,16 @@ featured: true
 order: 4
 repo: 'https://github.com/alireza-pakdaman/hybrid_images'
 hue: 200
+poster: '../../assets/images/hybrid-images.webp'
+posterAlt: 'A picture that reads CLOSE when it is large and FAR when it is small'
+cardImage: '../../assets/images/hybrid-images-card.webp'
 ---
 
 A classic computer-vision build: hybrid images combine the low-frequency
 components of one image with the high-frequency components of another, so the
 picture you see **changes with viewing distance:** one face up close, a
-different one from across the room.
+different one from across the room. The picture above is one of them: make it
+small, or step back, and CLOSE turns into FAR.
 
 ## How it works
 

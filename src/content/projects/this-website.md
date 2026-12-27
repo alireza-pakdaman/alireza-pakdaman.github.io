@@ -9,6 +9,9 @@ order: 7
 repo: 'https://github.com/alireza-pakdaman/alireza-pakdaman.github.io'
 link: 'https://alirezapakdaman.com'
 hue: 222
+poster: '../../assets/images/this-website.webp'
+posterAlt: 'The home page of this site, halfway through switching from light to dark'
+cardImage: '../../assets/images/this-website-card.webp'
 ---
 
 The rule for this site: some playful features, and a page that still loads
