@@ -105,6 +105,7 @@ function fuzzy(query: string, text: string): number {
   const q = query.toLowerCase();
   const t = text.toLowerCase();
   if (!q) return 0;
+  if (t.includes(q)) return 1000 - t.indexOf(q); // the same letters in a row always win
   let qi = 0;
   let score = 0;
   let streak = 0;
@@ -193,6 +194,7 @@ function open() {
   input = document.getElementById('cmdk-input') as HTMLInputElement | null;
   list = document.getElementById('cmdk-list') as HTMLUListElement | null;
   if (!dialog || !input || !list) return;
+  (document.getElementById('terminal') as HTMLDialogElement | null)?.close();
   commands = buildCommands();
   selected = 0;
   input.value = '';

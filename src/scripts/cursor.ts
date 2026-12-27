@@ -15,8 +15,10 @@ export function initCursor() {
   const grab = () => {
     dot = document.querySelector('.cursor-dot');
     ring = document.querySelector('.cursor-ring');
-    document.documentElement.classList.add('has-cursor');
+    // Nothing to draw until the mouse has moved.
+    document.documentElement.classList.toggle('has-cursor', seen);
   };
+  let seen = false;
   grab();
   document.addEventListener('astro:after-swap', grab);
   if (!dot || !ring) return;
@@ -27,7 +29,6 @@ export function initCursor() {
   let ry = ty;
   let vx = 0;
   let vy = 0;
-  let seen = false;
 
   const STIFFNESS = 0.14;
   const DAMPING = 0.68;
@@ -51,6 +52,7 @@ export function initCursor() {
       rx = tx;
       ry = ty;
       seen = true;
+      document.documentElement.classList.add('has-cursor');
     }
     if (dot) dot.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
 

@@ -185,6 +185,21 @@ const STYLES = `.stage {
 }
 `;
 
+// Outside the component: a new object on every render would make Sandpack reset the visitor's code.
+const FILES = {
+  '/App.js': APP,
+  '/MagneticButton.js': MAGNETIC,
+  '/StatCard.js': STATCARD,
+  '/styles.css': STYLES,
+};
+
+const OPTIONS = {
+  editorHeight: 480,
+  showLineNumbers: true,
+  showTabs: true,
+  resizablePanels: true,
+};
+
 export default function Playground() {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
@@ -198,22 +213,5 @@ export default function Playground() {
     return () => obs.disconnect();
   }, []);
 
-  return (
-    <Sandpack
-      template="react"
-      theme={theme}
-      files={{
-        '/App.js': APP,
-        '/MagneticButton.js': MAGNETIC,
-        '/StatCard.js': STATCARD,
-        '/styles.css': STYLES,
-      }}
-      options={{
-        editorHeight: 480,
-        showLineNumbers: true,
-        showTabs: true,
-        resizablePanels: true,
-      }}
-    />
-  );
+  return <Sandpack template="react" theme={theme} files={FILES} options={OPTIONS} />;
 }
