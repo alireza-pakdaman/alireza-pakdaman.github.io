@@ -6,7 +6,7 @@ const projects = await getCollection('projects');
 const pages: Record<string, { title: string; description: string }> = {
   playground: {
     title: 'Component Playground',
-    description: 'Live, editable code. Components from this site running in your browser',
+    description: 'Live, editable code. React components running in your browser',
   },
   // The home page and the projects with a poster have their own pictures in public/og.
   ...Object.fromEntries(
@@ -28,18 +28,20 @@ export const { getStaticPaths, GET } = await OGImageRoute({
     ],
     border: { color: [62, 207, 142], width: 12, side: 'inline-start' },
     padding: 72,
+    fonts: ['./node_modules/@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2'],
     font: {
       title: {
         size: 64,
         weight: 'Bold',
         color: [231, 234, 242],
         lineHeight: 1.15,
-        families: ['Space Grotesk', 'Arial'],
+        families: ['Space Grotesk'],
       },
       description: {
         size: 30,
         color: [154, 162, 180],
         lineHeight: 1.4,
+        families: ['Space Grotesk'],
       },
     },
   }),
