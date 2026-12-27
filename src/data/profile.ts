@@ -138,5 +138,5 @@ export const skills: { group: string; items: string[] }[] = [
     items: ['ETL pipelines', 'pandas', 'NumPy', 'Excel', 'Power BI', 'Tableau', 'PyTorch', 'TensorFlow', 'GANs & diffusion models', 'OpenCV', 'Jupyter'],
   },
   { group: 'Web', items: ['React', 'Astro', 'Flask', 'Node.js', 'HTML/CSS', 'REST APIs'] },
-  { group: 'Cloud & tools', items: ['Microsoft Azure', 'AWS', 'Docker', 'Linux', 'PostgreSQL', 'Git & GitHub'] },
+  { group: 'Cloud & tools', items: ['Microsoft Azure', 'AWS', 'Docker', 'Linux', 'PostgreSQL', 'Git & GitHub', 'GitHub Actions', 'pytest'] },
 ];
