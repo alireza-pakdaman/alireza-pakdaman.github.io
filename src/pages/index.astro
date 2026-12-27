@@ -343,6 +343,17 @@ const jsonLd = {
     }
   }
 
+  /* The same clean break in half-width windows. */
+  @media (min-width: 841px) and (max-width: 1010px) {
+    .hero-status .line-sep {
+      display: none;
+    }
+
+    .hero-status .line-sep + .line-part {
+      display: block;
+    }
+  }
+
   @media (max-width: 840px) {
     .hero {
       position: relative;
