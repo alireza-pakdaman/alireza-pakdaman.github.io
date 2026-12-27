@@ -5,7 +5,7 @@ import { profile } from '../data/profile';
 const { repos } = await getRepos();
 const langs = languageStats(repos);
 const max = Math.max(...langs.map((l) => l.count));
-const total = repos.length;
+const total = langs.reduce((sum, l) => sum + l.count, 0);
 const built = new Date().toISOString().slice(0, 10);
 
 // Chart geometry (viewBox units). Single measure → single hue; identity lives

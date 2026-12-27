@@ -14,7 +14,7 @@
   --ink: #1a1b20;
   --ink-2: #50545e;
   --ink-3: #83879199;
-  --ink-3-solid: #6e727c;
+  --ink-3-solid: #666a74;
   --line: rgba(26, 27, 32, 0.13);
   --accent: #4338ca;
   --accent-strong: #3730a3;
@@ -386,6 +386,7 @@ html.theme-sweep::view-transition-new(root) {
     --glow: none;
   }
 
+  .skip-link,
   nav.site-nav,
   .site-footer,
   .cursor-dot,
@@ -402,6 +403,13 @@ html.theme-sweep::view-transition-new(root) {
 
   .section {
     padding-block: 1.2rem;
+  }
+
+  .btn {
+    color: #000;
+    border: 1px solid #000;
+    background: none;
+    box-shadow: none;
   }
 
   a {
