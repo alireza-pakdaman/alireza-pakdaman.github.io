@@ -1,21 +1,30 @@
 ---
+import { Picture } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
-import Poster from './Poster.astro';
 
 interface Props {
   project: CollectionEntry<'projects'>;
 }
 
 const { project } = Astro.props;
-const { title, tagline, year, stack, poster, repo, link, linkLabel } = project.data;
+const { title, tagline, year, stack, poster, cardImage, repo, link, linkLabel } = project.data;
+// The name stands beside the picture, so the picture without words comes first.
+const art = cardImage ?? poster;
 const href = `/projects/${project.id}/`;
 ---
 
 <article class="lead card">
   {
-    poster && (
+    art && (
       <a class="lead-art" href={href} tabindex="-1" aria-hidden="true" transition:name={`art-${project.id}`}>
-        <Poster project={project} widths={[800, 1280, 1600]} sizes="(max-width: 840px) calc(100vw - 2.5rem), 40rem" />
+        <Picture
+          src={art}
+          alt=""
+          widths={[480, 800, 1200]}
+          sizes="(max-width: 840px) calc(100vw - 2.5rem), 40rem"
+          formats={['avif']}
+          fallbackFormat="webp"
+        />
       </a>
     )
   }
@@ -130,9 +139,9 @@ const href = `/projects/${project.id}/`;
     }
   }
 
-  @media (max-width: 640px) {
+  @media (max-width: 840px) {
     .lead-art {
-      aspect-ratio: auto;
+      aspect-ratio: 16 / 9;
     }
   }
 </style>
