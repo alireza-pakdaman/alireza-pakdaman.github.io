@@ -1,19 +1,51 @@
 [
   {
+    "name": "alireza-pakdaman",
+    "description": "My GitHub profile page",
+    "language": null,
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman",
+    "pushed_at": "2026-12-27T07:24:05Z"
+  },
+  {
     "name": "alireza-pakdaman.github.io",
-    "description": null,
-    "language": "HTML",
+    "description": "My website, alirezapakdaman.com, built with Astro and TypeScript",
+    "language": "Astro",
     "stargazers_count": 1,
     "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman.github.io",
-    "pushed_at": "2026-07-22T01:44:08Z"
+    "pushed_at": "2026-08-07T06:14:19Z"
+  },
+  {
+    "name": "exam-seating",
+    "description": "Gives students their exam seats by accommodation and time, and saves the plan as Excel and JSON",
+    "language": "Python",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/exam-seating",
+    "pushed_at": "2026-12-27T07:10:28Z"
+  },
+  {
+    "name": "Environmental-Monitoring",
+    "description": "Arduino station that shows temperature, humidity and light on a display and logs them with Python",
+    "language": "C++",
+    "stargazers_count": 1,
+    "html_url": "https://github.com/alireza-pakdaman/Environmental-Monitoring",
+    "pushed_at": "2026-12-27T07:10:21Z"
   },
   {
     "name": "hybrid_images",
-    "description": null,
+    "description": "Tkinter program that merges two photos: you see one up close and the other from far away",
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/hybrid_images",
-    "pushed_at": "2025-12-06T15:49:13Z"
+    "pushed_at": "2026-12-27T07:10:23Z"
+  },
+  {
+    "name": "stock-forecast-app",
+    "description": "Flask app that charts a stock's price and forecasts it with Prophet, with PDF and CSV export",
+    "language": "Python",
+    "stargazers_count": 0,
+    "html_url": "https://github.com/alireza-pakdaman/stock-forecast-app",
+    "pushed_at": "2026-12-27T07:10:19Z"
   },
   {
     "name": "wall-e",
@@ -24,36 +56,12 @@
     "pushed_at": "2025-10-08T12:05:49Z"
   },
   {
-    "name": "seat",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/seat",
-    "pushed_at": "2025-07-04T11:44:50Z"
-  },
-  {
-    "name": "stock-forecast-app",
-    "description": null,
-    "language": "Python",
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/stock-forecast-app",
-    "pushed_at": "2025-05-08T13:12:19Z"
-  },
-  {
     "name": "hacking_tools",
     "description": "develop and automate tools for hacking.",
     "language": "Python",
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/hacking_tools",
     "pushed_at": "2024-06-02T05:04:34Z"
-  },
-  {
-    "name": "alireza-pakdaman",
-    "description": "Config files for my GitHub profile.",
-    "language": null,
-    "stargazers_count": 0,
-    "html_url": "https://github.com/alireza-pakdaman/alireza-pakdaman",
-    "pushed_at": "2024-05-31T23:10:58Z"
   },
   {
     "name": "WWW",
@@ -69,7 +77,7 @@
     "language": null,
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/what-is-up-with-water",
-    "pushed_at": "2023-10-09T05:35:13Z"
+    "pushed_at": "2026-12-27T06:38:43Z"
   },
   {
     "name": "Image",
@@ -118,14 +126,6 @@
     "stargazers_count": 0,
     "html_url": "https://github.com/alireza-pakdaman/bot",
     "pushed_at": "2023-05-15T03:45:45Z"
-  },
-  {
-    "name": "Environmental-Monitoring",
-    "description": "Environmental Monitoring System with SVD and Machine Learning",
-    "language": "C++",
-    "stargazers_count": 1,
-    "html_url": "https://github.com/alireza-pakdaman/Environmental-Monitoring",
-    "pushed_at": "2023-04-25T23:28:44Z"
   },
   {
     "name": "harvard_uni_projects",
