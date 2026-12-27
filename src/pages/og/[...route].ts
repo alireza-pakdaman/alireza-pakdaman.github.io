@@ -6,7 +6,7 @@ const projects = await getCollection('projects');
 const pages: Record<string, { title: string; description: string }> = {
   site: {
     title: 'Alireza Pakdaman',
-    description: 'Software engineer · CS @ Ontario Tech ’27 · data analysis & generative AI',
+    description: 'Software developer · CS at Ontario Tech, April 2027 · Python, TypeScript, SQL',
   },
   playground: {
     title: 'Component Playground',

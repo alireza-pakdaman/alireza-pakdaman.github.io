@@ -80,7 +80,7 @@ async function run(raw: string) {
       print(HELP);
       break;
     case 'about':
-      print('Alireza Pakdaman, software engineer.');
+      print('Alireza Pakdaman, software developer.');
       print('CS @ Ontario Tech (April 2027). Data pipelines, Python, generative AI.');
       print('Currently: Data Analyst @ Ontario Tech University.');
       break;

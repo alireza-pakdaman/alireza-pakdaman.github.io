@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Alireza Pakdaman',
-  headline: 'Software Engineer',
+  headline: 'Software Developer',
   tagline:
     'I built a TTC delay forecast, the program that seats students at Ontario Tech’s test centre, and the generative AI for a live opera. I’m a data analyst at the university, where I finish my computer science degree in April 2027.',
   location: 'Greater Toronto Area, Canada',

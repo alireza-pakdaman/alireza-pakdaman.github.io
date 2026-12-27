@@ -21,13 +21,13 @@ const portraits = import.meta.glob<{ default: ImageMetadata }>(
 const portrait = Object.values(portraits)[0]?.default;
 
 const description =
-  'Alireza Pakdaman is a software engineer and CS undergrad at Ontario Tech University (2027). C++, Python, TypeScript; data analysis and generative AI, from statistical pipelines to AI visuals for live opera.';
+  'Software developer in the Toronto area, CS degree in April 2027. Built a TTC delay forecast, an exam-seating program and the generative AI for a live opera.';
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: profile.name,
-  jobTitle: 'Software Engineer',
+  jobTitle: profile.headline,
   email: `mailto:${profile.email}`,
   url: profile.site,
   sameAs: [profile.github, profile.linkedin],
@@ -39,13 +39,13 @@ const jsonLd = {
 };
 ---
 
-<Base title="Alireza Pakdaman | Software Engineer" description={description} ogSlug="site">
+<Base title={`${profile.name} | ${profile.headline}`} description={description} ogSlug="site">
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
 
   <!-- ============================================================ hero -->
   <section class="hero container" aria-label="Introduction">
     <div class="hero-copy">
-      <p class="mono-label">software engineer · greater toronto area</p>
+      <p class="mono-label">software developer · greater toronto area</p>
       <h1 class="hero-name">Alireza<br />Pakdaman</h1>
       <p class="hero-tagline">{profile.tagline}</p>
       <p class="hero-status">
