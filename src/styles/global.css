@@ -183,7 +183,7 @@ kbd {
 }
 
 .section {
-  padding-block: clamp(3.5rem, 5.6vw, 6rem);
+  padding-block: clamp(3.5rem, 5vw, 5.5rem);
 }
 
 /* Anchored sections stop below the sticky header. */
