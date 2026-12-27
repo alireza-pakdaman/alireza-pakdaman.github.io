@@ -75,7 +75,8 @@ const jsonLd = {
           <Picture
             src={portrait}
             alt="Portrait of Alireza Pakdaman"
-            width={520}
+            width={380}
+            densities={[1, 2]}
             formats={['avif', 'webp']}
             fallbackFormat="jpeg"
             class="hero-portrait"
@@ -203,6 +204,10 @@ const jsonLd = {
     padding-block: clamp(3.5rem, 10vh, 7rem);
   }
 
+  .hero .mono-label {
+    font-size: clamp(0.78rem, 1.15vw, 1rem);
+  }
+
   .hero-name {
     font-size: clamp(2.9rem, 7.5vw, 5rem);
     margin: 0.4rem 0 1.1rem;
@@ -221,7 +226,7 @@ const jsonLd = {
     align-items: center;
     gap: 0.55rem;
     font-family: var(--font-mono);
-    font-size: 0.82rem;
+    font-size: 0.78rem;
     color: var(--ink-2);
     border: 1px solid var(--line);
     border-radius: 99px;
@@ -274,6 +279,7 @@ const jsonLd = {
 
   .hero-visual {
     justify-self: end;
+    width: min(100%, 380px);
   }
 
   :global(.hero-portrait) {
@@ -342,6 +348,7 @@ const jsonLd = {
       position: absolute;
       top: 2.2rem;
       right: 0;
+      width: auto;
     }
 
     :global(.hero-portrait) {
@@ -419,7 +426,6 @@ const jsonLd = {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1.4rem;
-    align-items: start;
   }
 
   .edu-card {
@@ -443,7 +449,7 @@ const jsonLd = {
     margin: 0;
   }
 
-  .certs-title {
+  .edu-card .certs-title {
     margin-bottom: 0.7rem;
   }
 
@@ -470,7 +476,7 @@ const jsonLd = {
   /* ---------------------------------------------------------- contact */
   .contact-cta {
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1fr auto;
     gap: 2rem;
     align-items: center;
     padding: clamp(1.8rem, 5vw, 3rem);
@@ -481,6 +487,7 @@ const jsonLd = {
 
   .contact-cta h2 {
     margin-bottom: 0.5rem;
+    font-size: clamp(1.6rem, 3.2vw, 2.2rem);
   }
 
   .contact-cta p {
