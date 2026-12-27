@@ -60,22 +60,24 @@ function barPath(x: number, y: number, w: number, h: number): string {
     }
   </svg>
 
-  <table class="visually-hidden">
-    <caption>Primary language across public GitHub repositories</caption>
-    <thead>
-      <tr><th scope="col">Language</th><th scope="col">Repositories</th></tr>
-    </thead>
-    <tbody>
-      {
-        langs.map((l) => (
-          <tr>
-            <td>{l.language}</td>
-            <td>{l.count}</td>
-          </tr>
-        ))
-      }
-    </tbody>
-  </table>
+  <div class="visually-hidden">
+    <table>
+      <caption>Primary language across public GitHub repositories</caption>
+      <thead>
+        <tr><th scope="col">Language</th><th scope="col">Repositories</th></tr>
+      </thead>
+      <tbody>
+        {
+          langs.map((l) => (
+            <tr>
+              <td>{l.language}</td>
+              <td>{l.count}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
 
   <p class="gh-link">
     <a href={profile.github} target="_blank" rel="noopener">Browse the repos →</a>

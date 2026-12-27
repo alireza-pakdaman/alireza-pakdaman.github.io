@@ -171,7 +171,7 @@ const siteData = {
         </div>
         <div id="term-out" class="term-out" role="log" aria-live="polite"></div>
         <form id="term-form" class="term-line">
-          <label for="term-in" class="term-prompt" aria-hidden="true">visitor@alirezapakdaman:~$</label>
+          <label for="term-in" class="term-prompt" aria-hidden="true"><span class="term-host">visitor@alirezapakdaman:</span>~$</label>
           <input id="term-in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input" />
         </form>
       </div>
@@ -600,8 +600,15 @@ const siteData = {
     white-space: nowrap;
   }
 
+  @media (max-width: 640px) {
+    .term-host {
+      display: none;
+    }
+  }
+
   #term-in {
     flex: 1;
+    min-width: 0;
     border: 0;
     background: transparent;
     color: #d7e0d9;

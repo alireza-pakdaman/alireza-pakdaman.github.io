@@ -225,6 +225,7 @@ const jsonLd = {
   }
 
   .status-dot {
+    flex: none;
     width: 8px;
     height: 8px;
     border-radius: 50%;
@@ -305,15 +306,31 @@ const jsonLd = {
     color: var(--ink-3-solid);
   }
 
+  @media (max-width: 480px) {
+    /* The links need two lines here, and a dot would hang at the end of the first. */
+    .hero-contact span {
+      display: none;
+    }
+  }
+
   @media (max-width: 840px) {
     .hero {
       grid-template-columns: 1fr;
-      gap: 2rem;
+      gap: 1.6rem;
+      padding-block: 2.2rem 3.5rem;
     }
 
     .hero-visual {
       order: -1;
       justify-self: start;
+    }
+
+    :global(.hero-portrait) {
+      display: block;
+      width: 7rem;
+      aspect-ratio: 1;
+      object-fit: cover;
+      object-position: 50% 25%;
     }
 
     .hero-monogram {
