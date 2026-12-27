@@ -12,8 +12,11 @@ const pages: Record<string, { title: string; description: string }> = {
     title: 'Component Playground',
     description: 'Live, editable code. Components from this site running in your browser',
   },
+  // Projects with a poster have their own picture in public/og/projects.
   ...Object.fromEntries(
-    projects.map((p) => [`projects/${p.id}`, { title: p.data.title, description: p.data.tagline }])
+    projects
+      .filter((p) => !p.data.poster)
+      .map((p) => [`projects/${p.id}`, { title: p.data.title, description: p.data.tagline }])
   ),
 };
 

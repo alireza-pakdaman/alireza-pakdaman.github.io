@@ -5,7 +5,7 @@ year: '2025'
 role: 'Undergraduate R&D Scientist · Ontario Tech University'
 stack: ['Python', 'GANs', 'Diffusion models', 'Audio ML']
 featured: true
-order: 1
+order: 2
 link: 'https://businessandit.ontariotechu.ca/fbit-xo/arts-and-humanities/meladramma-ai1.php'
 hue: 285
 ---

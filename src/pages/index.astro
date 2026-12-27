@@ -3,13 +3,14 @@ import { getCollection } from 'astro:content';
 import { Picture } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import Base from '../layouts/Base.astro';
+import LeadProject from '../components/LeadProject.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Timeline from '../components/Timeline.astro';
 import GitHubActivity from '../components/GitHubActivity.astro';
 import { profile, skills, education, certifications } from '../data/profile';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
-const featured = projects.filter((p) => p.data.featured);
+const [lead, ...others] = projects.filter((p) => p.data.featured);
 
 // Portrait is optional: drop profile.jpg (or .png/.webp) into src/assets/images
 // and it appears here on the next build; until then, a monogram placeholder.
@@ -91,8 +92,9 @@ const jsonLd = {
       <p class="mono-label">selected work</p>
       <h2 id="projects-h">Projects</h2>
     </div>
+    <LeadProject project={lead} />
     <div class="projects-grid">
-      {featured.map((p) => <ProjectCard project={p} />)}
+      {others.map((p) => <ProjectCard project={p} />)}
     </div>
     <p class="section-foot">
       Want the interactive version? Try the <a href="/playground">component playground</a>, with live, editable

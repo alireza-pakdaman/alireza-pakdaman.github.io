@@ -5,7 +5,7 @@ year: '2025'
 role: 'Computer vision coursework, taken further'
 stack: ['Python', 'OpenCV', 'NumPy', 'Signal processing']
 featured: true
-order: 3
+order: 4
 repo: 'https://github.com/alireza-pakdaman/hybrid_images'
 hue: 200
 ---

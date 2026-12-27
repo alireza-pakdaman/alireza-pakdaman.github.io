@@ -5,7 +5,7 @@ year: '2025–2026'
 role: 'Developer, as part of my job'
 stack: ['Python', 'pandas', 'Flask', 'Excel']
 featured: true
-order: 2
+order: 3
 repo: 'https://github.com/alireza-pakdaman/exam-seating'
 hue: 160
 ---

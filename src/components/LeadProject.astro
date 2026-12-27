@@ -1,0 +1,133 @@
+---
+import { Picture } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+}
+
+const { project } = Astro.props;
+const { title, tagline, year, stack, poster, repo, link, linkLabel } = project.data;
+const href = `/projects/${project.id}`;
+---
+
+<article class="lead card">
+  {
+    poster && (
+      <a class="lead-art" href={href} tabindex="-1" aria-hidden="true" transition:name={`art-${project.id}`}>
+        <Picture
+          src={poster}
+          alt=""
+          widths={[480, 800, 1280, 1600]}
+          sizes="(max-width: 840px) calc(100vw - 2.5rem), 40rem"
+          formats={['avif']}
+          fallbackFormat="webp"
+        />
+      </a>
+    )
+  }
+  <div class="lead-body">
+    <h3 class="lead-title"><a href={href} transition:name={`title-${project.id}`}>{title}</a></h3>
+    <p class="lead-tagline">{tagline}</p>
+    <p class="lead-meta">
+      <span class="lead-year">{year}</span>
+      {stack.map((s) => <span class="chip">{s}</span>)}
+    </p>
+    <p class="lead-links">
+      {
+        link && (
+          <a class="btn" href={link} target="_blank" rel="noopener" data-magnetic>
+            {linkLabel} ↗
+          </a>
+        )
+      }
+      {
+        repo && (
+          <a class="btn btn-ghost" href={repo} target="_blank" rel="noopener" data-magnetic>
+            Code ↗
+          </a>
+        )
+      }
+    </p>
+  </div>
+</article>
+
+<style>
+  .lead {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    overflow: hidden;
+    margin-bottom: 1.4rem;
+  }
+
+  .lead-art {
+    display: block;
+    aspect-ratio: 16 / 10;
+    background: #0a0d13;
+  }
+
+  .lead-art :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .lead-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.9rem;
+    padding: 1.6rem 1.8rem;
+  }
+
+  .lead-title {
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+    margin: 0;
+  }
+
+  .lead-title a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .lead-title a:hover {
+    color: var(--accent);
+  }
+
+  .lead-tagline {
+    color: var(--ink-2);
+    margin: 0;
+  }
+
+  .lead-meta,
+  .lead-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0;
+  }
+
+  .lead-links {
+    gap: 0.8rem;
+    margin-top: 0.4rem;
+  }
+
+  .lead-year {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--ink-3-solid);
+    margin-right: 0.2rem;
+  }
+
+  @media (max-width: 840px) {
+    .lead {
+      grid-template-columns: 1fr;
+    }
+
+    .lead-body {
+      padding: 1.2rem 1.25rem 1.4rem;
+    }
+  }
+</style>

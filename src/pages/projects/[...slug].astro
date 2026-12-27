@@ -1,4 +1,5 @@
 ---
+import { Picture } from 'astro:assets';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -23,7 +24,7 @@ interface Props {
 
 const { project, prev, next } = Astro.props;
 const { Content } = await render(project);
-const { title, tagline, year, role, stack, repo, link, hue, order } = project.data;
+const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, poster, posterAlt } = project.data;
 ---
 
 <Base title={`${title} — Alireza Pakdaman`} description={tagline} ogSlug={`projects/${project.id}`}>
@@ -31,9 +32,26 @@ const { title, tagline, year, role, stack, repo, link, hue, order } = project.da
     <p class="backlink"><a href="/#projects">← All projects</a></p>
 
     <header class="project-head">
-      <div class="project-art" transition:name={`art-${project.id}`} aria-hidden="true">
-        <span class="project-glyph">{String(order).padStart(2, '0')}</span>
-      </div>
+      {
+        poster ? (
+          <div class="project-poster" transition:name={`art-${project.id}`}>
+            <Picture
+              src={poster}
+              alt={posterAlt}
+              widths={[480, 800, 1200, 1600]}
+              sizes="(max-width: 46rem) calc(100vw - 2.5rem), 46rem"
+              formats={['avif']}
+              fallbackFormat="webp"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+        ) : (
+          <div class="project-art" transition:name={`art-${project.id}`} aria-hidden="true">
+            <span class="project-glyph">{String(order).padStart(2, '0')}</span>
+          </div>
+        )
+      }
       <p class="mono-label">{year}{role ? ` · ${role}` : ''}</p>
       <h1 transition:name={`title-${project.id}`}>{title}</h1>
       <p class="lede">{tagline}</p>
@@ -45,7 +63,7 @@ const { title, tagline, year, role, stack, repo, link, hue, order } = project.da
           <p class="project-links">
             {link && (
               <a class="btn" href={link} target="_blank" rel="noopener" data-magnetic>
-                Visit ↗
+                {linkLabel} ↗
               </a>
             )}
             {repo && (
@@ -118,6 +136,22 @@ const { title, tagline, year, role, stack, repo, link, hue, order } = project.da
       radial-gradient(120% 160% at 15% 0%, oklch(72% 0.14 var(--hue) / 0.55), transparent 60%),
       radial-gradient(130% 140% at 90% 110%, oklch(55% 0.16 calc(var(--hue) + 40) / 0.5), transparent 55%),
       linear-gradient(160deg, var(--bg-inset), var(--bg-raised));
+  }
+
+  .project-poster {
+    aspect-ratio: 16 / 10;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    margin-bottom: 1.8rem;
+    overflow: hidden;
+    background: #0a0d13;
+  }
+
+  .project-poster :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   .project-glyph {

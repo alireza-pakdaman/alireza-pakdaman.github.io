@@ -5,7 +5,7 @@ year: '2025'
 role: 'Personal project'
 stack: ['Python', 'Flask', 'Prophet', 'Plotly', 'pandas', 'Docker']
 featured: true
-order: 4
+order: 5
 repo: 'https://github.com/alireza-pakdaman/stock-forecast-app'
 hue: 150
 ---

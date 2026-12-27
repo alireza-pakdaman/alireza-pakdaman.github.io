@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -6,13 +7,19 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, tagline, year, stack, hue } = project.data;
+const { title, tagline, year, stack, hue, cardImage } = project.data;
 const href = `/projects/${project.id}`;
 ---
 
 <a class="project-card card" href={href} style={`--hue: ${hue}`}>
   <div class="card-art" transition:name={`art-${project.id}`} aria-hidden="true">
-    <span class="card-glyph">{String(project.data.order).padStart(2, '0')}</span>
+    {
+      cardImage ? (
+        <Image src={cardImage} alt="" width={720} />
+      ) : (
+        <span class="card-glyph">{String(project.data.order).padStart(2, '0')}</span>
+      )
+    }
   </div>
   <div class="card-body">
     <h3 class="card-title" transition:name={`title-${project.id}`}>{title}</h3>
@@ -50,6 +57,13 @@ const href = `/projects/${project.id}`;
       radial-gradient(130% 140% at 90% 110%, oklch(55% 0.16 calc(var(--hue) + 40) / 0.5), transparent 55%),
       linear-gradient(160deg, oklch(from var(--bg-inset) l c h), oklch(from var(--bg-raised) l c h));
     border-bottom: 1px solid var(--line);
+  }
+
+  .card-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   .card-glyph {
