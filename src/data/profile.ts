@@ -2,7 +2,7 @@ export const profile = {
   name: 'Alireza Pakdaman',
   headline: 'Software Developer',
   tagline:
-    'I built a TTC delay forecast, the program that seats students at Ontario Tech’s test centre, and the generative AI for a live opera. I’m a data analyst at the university, where I finish my computer science degree in April 2027.',
+    'I built a TTC delay forecast, an exam-seating program for Ontario Tech’s test centre, and the generative AI for a live opera. I’m a data analyst at the university, where I finish my computer science degree in April 2027.',
   location: 'Greater Toronto Area, Canada',
   email: 'alirezapakdaman23@gmail.com',
   github: 'https://github.com/alireza-pakdaman',
@@ -106,6 +106,12 @@ export const education = {
   degree: 'BSc (Hons) Computer Science',
   start: 'Sep 2022',
   end: 'Apr 2027 (expected)',
+};
+
+export const award = {
+  title: '1st place, AI competition in Turkey',
+  date: 'Sep 2025',
+  summary: 'Built the team’s model, which finds landmarks on hoof X-rays.',
 };
 
 export const certifications: { label: string; href?: string }[] = [

@@ -7,7 +7,7 @@ import LeadProject from '../components/LeadProject.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Timeline from '../components/Timeline.astro';
 import GitHubActivity from '../components/GitHubActivity.astro';
-import { profile, skills, education, certifications } from '../data/profile';
+import { award, certifications, education, profile, skills } from '../data/profile';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const [lead, ...others] = projects.filter((p) => p.data.featured);
@@ -103,8 +103,7 @@ const jsonLd = {
       {others.map((p) => <ProjectCard project={p} />)}
     </div>
     <p class="section-foot">
-      Want the interactive version? Try the <a href="/playground/">component playground</a>, with live, editable
-      code from this site.
+      You can also edit some of this site’s own components in the <a href="/playground/">playground</a>.
     </p>
   </section>
 
@@ -146,13 +145,20 @@ const jsonLd = {
   <section id="education" class="section container" aria-labelledby="education-h">
     <div class="section-head">
       <p class="mono-label">foundation</p>
-      <h2 id="education-h">Education</h2>
+      <h2 id="education-h">Education and awards</h2>
     </div>
     <div class="edu-layout">
-      <div class="card edu-card">
-        <p class="tl-dates-like">{education.start} – {education.end}</p>
-        <h3>{education.degree}</h3>
-        <p class="edu-school">{education.school}</p>
+      <div class="edu-column">
+        <div class="card edu-card">
+          <p class="tl-dates-like">{education.start} – {education.end}</p>
+          <h3>{education.degree}</h3>
+          <p class="edu-school">{education.school}</p>
+        </div>
+        <div class="card edu-card">
+          <p class="tl-dates-like">{award.date}</p>
+          <h3>{award.title}</h3>
+          <p class="edu-school">{award.summary}</p>
+        </div>
       </div>
       <div class="card edu-card">
         <h3 class="certs-title">Certifications</h3>
@@ -425,6 +431,11 @@ const jsonLd = {
   .edu-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 1.4rem;
+  }
+
+  .edu-column {
+    display: grid;
     gap: 1.4rem;
   }
 

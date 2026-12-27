@@ -36,8 +36,8 @@ likely to be delayed, for any hour of the next seven days.
 ## How good is it?
 
 I replayed December 2025 to November 2026, using only what was known at the
-time. Of the 10 bus routes it ranked highest for the afternoon rush, 4.4 had a
-delay. Ten random routes would give 1.8.
+time. On an average afternoon rush, 4.4 of the 10 bus routes it ranked highest
+had a delay. Ten random routes would give 1.8.
 
 A plain average of past delays does that nearly as well, because the bad routes
 are bad most days. The difference is the weather. When at least 5 cm of snow had

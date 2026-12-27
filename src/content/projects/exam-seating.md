@@ -1,6 +1,6 @@
 ---
 title: 'Exam Seating'
-tagline: 'Gives students exam seats that fit their accommodation, for a university test centre'
+tagline: 'Finds a seat for each student who needs extra time, a private room or a special desk for an exam'
 year: '2025–2026'
 role: 'Developer, as part of my job'
 stack: ['Python', 'pandas', 'Flask', 'Excel']
@@ -13,9 +13,9 @@ posterAlt: 'Seating plan by kind of room at 4 PM on a made-up exam day, with 108
 cardImage: '../../assets/images/exam-seating-card.webp'
 ---
 
-Students who need extra time, a private room or a special desk write their exams
-at the university's test centre. I built the program that works out who sits
-where, and staff there have used it.
+At Ontario Tech, students with accommodations like these write their exams at
+the test centre. I built the program that works out who sits where, and staff
+there have used it.
 
 ## How it works
 
@@ -30,4 +30,5 @@ where, and staff there have used it.
 
 The public repository has the first version: fixed column names, 169 seats, no
 web page and no PDF. The picture shows its plan for a made-up day with 400
-students.
+students: each square is a seat, each colour a kind of room, and the dark ones
+are free.
