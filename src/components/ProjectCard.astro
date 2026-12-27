@@ -8,7 +8,7 @@ interface Props {
 
 const { project } = Astro.props;
 const { title, tagline, year, stack, hue, cardImage } = project.data;
-const href = `/projects/${project.id}`;
+const href = `/projects/${project.id}/`;
 ---
 
 <a class="project-card card" href={href} style={`--hue: ${hue}`}>

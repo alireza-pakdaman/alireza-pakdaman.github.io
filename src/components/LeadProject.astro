@@ -8,7 +8,7 @@ interface Props {
 
 const { project } = Astro.props;
 const { title, tagline, year, stack, poster, repo, link, linkLabel } = project.data;
-const href = `/projects/${project.id}`;
+const href = `/projects/${project.id}/`;
 ---
 
 <article class="lead card">

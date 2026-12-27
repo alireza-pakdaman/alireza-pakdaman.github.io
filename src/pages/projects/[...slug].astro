@@ -83,7 +83,7 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
     <nav class="project-nav" aria-label="More projects">
       {
         prev ? (
-          <a href={`/projects/${prev.id}`} class="pn pn-prev">
+          <a href={`/projects/${prev.id}/`} class="pn pn-prev">
             <span class="pn-label">← Previous</span>
             <span class="pn-title">{prev.data.title}</span>
           </a>
@@ -93,7 +93,7 @@ const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, po
       }
       {
         next ? (
-          <a href={`/projects/${next.id}`} class="pn pn-next">
+          <a href={`/projects/${next.id}/`} class="pn pn-next">
             <span class="pn-label">Next →</span>
             <span class="pn-title">{next.data.title}</span>
           </a>

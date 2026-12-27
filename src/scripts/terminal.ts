@@ -93,7 +93,7 @@ async function run(raw: string) {
       if (p) {
         print(`opening ${p.slug}…`, 'term-ok');
         closeTerminal();
-        navigate(`/projects/${p.slug}`);
+        navigate(`/projects/${p.slug}/`);
       } else {
         print(`no such project: ${arg || '(none)'}. try \`projects\``, 'term-err');
       }

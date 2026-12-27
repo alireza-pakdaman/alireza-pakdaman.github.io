@@ -17,7 +17,7 @@ fast.
 ## Under the hood
 
 - **Astro islands architecture:** the homepage ships about 10 kB of
-  JavaScript (gzipped); React loads only on the [playground](/playground) for the live code sandbox.
+  JavaScript (gzipped); React loads only on the [playground](/playground/) for the live code sandbox.
 - **Native View Transitions:** project cards morph into their detail pages
   with the browser's View Transitions API. No animation library.
 - **Hand-rolled interaction:** the spring-physics cursor, ⌘K command palette,

@@ -35,7 +35,7 @@ export const experience: Role[] = [
     summary:
       'Write and maintain the Python and R pipelines behind recurring student and financial reports, which staff read in Power BI, Excel or as PDF. Built an exam-seating program for the test centre. Together they save staff more than 20 hours a month.',
     tags: ['Python', 'R', 'SQL', 'Power BI', 'Excel'],
-    links: [{ label: 'Exam seating', href: '/projects/exam-seating' }],
+    links: [{ label: 'Exam seating', href: '/projects/exam-seating/' }],
   },
   {
     org: 'Ontario Tech University',

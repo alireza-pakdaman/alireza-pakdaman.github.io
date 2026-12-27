@@ -44,7 +44,7 @@ function buildCommands(): Cmd[] {
     { id: 'exp', label: 'Jump to experience', group: 'Navigate', keywords: 'jobs timeline', run: go('/#experience') },
     { id: 'skills', label: 'Jump to skills', group: 'Navigate', keywords: 'stack tech', run: go('/#skills') },
     { id: 'contact', label: 'Jump to contact', group: 'Navigate', keywords: 'email hire', run: go('/#contact') },
-    { id: 'playground', label: 'Open the playground', group: 'Navigate', keywords: 'sandbox code live', run: go('/playground') },
+    { id: 'playground', label: 'Open the playground', group: 'Navigate', keywords: 'sandbox code live', run: go('/playground/') },
   ];
 
   for (const p of data.projects) {
@@ -53,7 +53,7 @@ function buildCommands(): Cmd[] {
       label: `Open project: ${p.title}`,
       group: 'Projects',
       keywords: p.tagline,
-      run: go(`/projects/${p.slug}`),
+      run: go(`/projects/${p.slug}/`),
     });
   }
 
