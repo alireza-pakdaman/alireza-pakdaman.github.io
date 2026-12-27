@@ -126,7 +126,7 @@ const jsonLd = {
       <div class="skills-groups">
         {
           skills.map((g) => (
-            <div class="skill-group reveal">
+            <div class="skill-group">
               <h3>{g.group}</h3>
               <ul>
                 {g.items.map((item) => (
@@ -148,12 +148,12 @@ const jsonLd = {
       <h2 id="education-h">Education</h2>
     </div>
     <div class="edu-layout">
-      <div class="card edu-card reveal">
+      <div class="card edu-card">
         <p class="tl-dates-like">{education.start} – {education.end}</p>
         <h3>{education.degree}</h3>
         <p class="edu-school">{education.school}</p>
       </div>
-      <div class="card edu-card reveal">
+      <div class="card edu-card">
         <h3 class="certs-title">Certifications</h3>
         <ul class="certs-list">
           {
@@ -273,7 +273,7 @@ const jsonLd = {
   }
 
   .hero-visual {
-    justify-self: center;
+    justify-self: end;
   }
 
   :global(.hero-portrait) {
@@ -319,7 +319,7 @@ const jsonLd = {
       display: none;
     }
 
-    .line-part {
+    .line-sep + .line-part {
       display: block;
     }
 
@@ -332,26 +332,38 @@ const jsonLd = {
 
   @media (max-width: 840px) {
     .hero {
-      grid-template-columns: 1fr;
-      gap: 1.6rem;
+      position: relative;
+      display: block;
       padding-block: 2.2rem 3.5rem;
     }
 
+    /* The photo stands beside the name, as on a business card. */
     .hero-visual {
-      order: -1;
-      justify-self: start;
+      position: absolute;
+      top: 2.2rem;
+      right: 0;
     }
 
     :global(.hero-portrait) {
       display: block;
-      width: 7rem;
+      width: clamp(5.2rem, 26vw, 10rem);
       aspect-ratio: 1;
       object-fit: cover;
-      object-position: 50% 25%;
+      object-position: 50% 0;
     }
 
     .hero-monogram {
       display: none;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero {
+      padding-block: 1.6rem 2.5rem;
+    }
+
+    .hero-visual {
+      top: 1.6rem;
     }
   }
 

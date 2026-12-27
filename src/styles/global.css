@@ -67,6 +67,13 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 img,
@@ -91,6 +98,12 @@ h4 {
 
 p {
   margin: 0 0 1em;
+}
+
+/* No single word on a last line. */
+p,
+li {
+  text-wrap: pretty;
 }
 
 a {
@@ -253,6 +266,8 @@ kbd {
   color: var(--ink-2);
   background: var(--bg-raised);
   white-space: nowrap;
+  /* The font would join the two plus signs of C++ into one. */
+  font-variant-ligatures: none;
 }
 
 /* ---------------------------------------------------------------- cards */
@@ -305,6 +320,11 @@ html.has-cursor[data-cursor-hover] .cursor-ring {
   opacity: 1;
 }
 
+/* It cannot follow the mouse into the playground's preview, and a pop-up covers it. */
+html:is(:has(iframe), :has(dialog[open])) :is(.cursor-dot, .cursor-ring) {
+  display: none;
+}
+
 /* --------------------------------------------- theme sweep (view transition) */
 html.theme-sweep::view-transition-old(root),
 html.theme-sweep::view-transition-new(root) {
@@ -314,6 +334,11 @@ html.theme-sweep::view-transition-new(root) {
 
 html.theme-sweep::view-transition-old(root) {
   z-index: 1;
+}
+
+/* Titles and pictures that move between pages would otherwise fade ahead of the circle. */
+html.theme-sweep * {
+  view-transition-name: none !important;
 }
 
 html.theme-sweep::view-transition-new(root) {
@@ -327,28 +352,6 @@ html.theme-sweep::view-transition-new(root) {
   }
   to {
     clip-path: circle(var(--sweep-r, 150vmax) at var(--sweep-x, 50%) var(--sweep-y, 0%));
-  }
-}
-
-/* ------------------------------------------- scroll-driven reveals (CSS only) */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .reveal {
-      animation: reveal-up linear both;
-      animation-timeline: view();
-      animation-range: entry 5% entry 45%;
-    }
-  }
-}
-
-@keyframes reveal-up {
-  from {
-    opacity: 0;
-    transform: translateY(26px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
   }
 }
 
@@ -395,16 +398,29 @@ html.theme-sweep::view-transition-new(root) {
   .cursor-ring,
   .theme-toggle,
   .palette-btn,
+  #contact,
   .no-print {
     display: none !important;
   }
 
   body {
+    display: block;
     font-size: 11pt;
   }
 
   .section {
     padding-block: 1.2rem;
+  }
+
+  .section-head {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
+  .card,
+  .project-card,
+  .timeline-item {
+    break-inside: avoid;
   }
 
   .btn {

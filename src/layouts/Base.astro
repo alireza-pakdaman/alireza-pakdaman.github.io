@@ -95,9 +95,9 @@ const siteData = {
           <span aria-hidden="true">ap<span class="brand-cursor">_</span></span>
         </a>
         <ul class="nav-links">
-          <li><a href="/#projects">Work</a></li>
+          <li><a href="/#projects">Projects</a></li>
           <li><a href="/#experience">Experience</a></li>
-          <li><a href="/playground/">Playground</a></li>
+          <li class="nav-wide"><a href="/playground/">Playground</a></li>
         </ul>
         <div class="nav-actions">
           <button class="palette-btn" type="button">
@@ -301,11 +301,33 @@ const siteData = {
   }
 
   @media (max-width: 640px) {
+    .site-nav,
     .nav-links {
-      display: none;
+      gap: 0.8rem;
     }
 
+    .nav-links a {
+      display: block;
+      padding-block: 0.6rem;
+      font-size: 0.88rem;
+    }
+
+    .nav-actions {
+      gap: 0.5rem;
+    }
+
+    .nav-resume {
+      padding-inline: 0.75rem;
+    }
+
+    .nav-wide,
     .palette-btn {
+      display: none;
+    }
+  }
+
+  @media (max-width: 350px) {
+    .nav-links li:first-child {
       display: none;
     }
   }
@@ -346,6 +368,9 @@ const siteData = {
   }
 
   .footer-links a {
+    display: inline-block;
+    padding-block: 0.6rem;
+    margin-block: -0.6rem;
     color: var(--ink-2);
     font-size: 0.92rem;
   }
@@ -583,6 +608,7 @@ const siteData = {
     font-family: var(--font-mono);
     font-size: 0.83rem;
     line-height: 1.55;
+    font-variant-ligatures: none;
   }
 
   .term-row {
@@ -600,6 +626,10 @@ const siteData = {
 
   .term-ok {
     color: #3ecf8e;
+  }
+
+  .term-sub {
+    padding-left: 2ch;
   }
 
   .term-err {

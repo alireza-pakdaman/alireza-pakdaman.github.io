@@ -5,7 +5,7 @@ import { experience } from '../data/profile';
 <ol class="timeline">
   {
     experience.map((r) => (
-      <li class="timeline-item reveal">
+      <li class="timeline-item">
         <div class="tl-marker" aria-hidden="true" />
         <div class="tl-content">
           <p class="tl-dates">
@@ -60,27 +60,6 @@ import { experience } from '../data/profile';
     bottom: 8px;
     width: 2px;
     background: var(--line);
-  }
-
-  /* The rail "draws" itself as the section scrolls through the viewport. */
-  @supports (animation-timeline: view()) {
-    @media (prefers-reduced-motion: no-preference) {
-      .timeline::before {
-        transform-origin: top;
-        animation: tl-draw linear both;
-        animation-timeline: view();
-        animation-range: entry 10% exit 60%;
-      }
-    }
-  }
-
-  @keyframes tl-draw {
-    from {
-      transform: scaleY(0);
-    }
-    to {
-      transform: scaleY(1);
-    }
   }
 
   .timeline-item {
