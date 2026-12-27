@@ -1,44 +1,35 @@
 # alirezapakdaman.com
 
-Personal portfolio of **Alireza Pakdaman**, software engineer, CS @ Ontario
-Tech University ('27). Live at [alirezapakdaman.com](https://alirezapakdaman.com).
+My portfolio site, [alirezapakdaman.com](https://alirezapakdaman.com), built with Astro and TypeScript. Each project has its own page, and there is a playground with a live code editor.
 
-## What's in here
+## Run it
 
-- **[Astro](https://astro.build) islands architecture:** the homepage ships
-  ~zero JavaScript; React loads only on `/playground` for the live Sandpack
-  code editor.
-- **Native View Transitions:** project cards morph into detail pages; the
-  theme toggle sweeps a `clip-path` circle from the click point.
-- **Hand-rolled interaction:** spring-physics cursor, ⌘K command palette, and
-  a terminal easter egg (press `>`), all small vanilla TypeScript modules.
-- **Build-time data:** the GitHub activity chart is a static SVG rendered at
-  deploy time from the GitHub API (with a committed snapshot as fallback).
-- **Accessibility & performance as features:** keyboard navigable, visible
-  focus rings, `aria-live` announcements, `prefers-reduced-motion` fallbacks,
-  self-hosted subset fonts, AVIF/WebP images.
-
-## Development
+It needs Node 22.12 or newer.
 
 ```sh
 npm install
-npm run dev       # local dev server
-npm run build     # production build → dist/
-npm run preview   # serve the production build locally
+npm run dev
 ```
 
-## Editing content (no code required)
+`npm run dev` starts a local server that reloads on changes. `npm run build` writes the finished site to `dist/`, and `npm run preview` serves it from there.
 
-| What | Where |
-| --- | --- |
-| Projects | `src/content/projects/*.md`: one markdown file per project. Delete a file to remove it from the site; look for `TODO(Alireza)` comments to fill in details. |
-| Jobs, skills, education, links | `src/data/profile.ts` |
-| Portrait & project images | drop files into `src/assets/images/`, see the README in that folder |
-| Resume | replace `public/resume.pdf` |
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it on GitHub Pages.
 
-Every push to `main` triggers the GitHub Actions workflow, which builds the
-site and deploys it to GitHub Pages (custom domain via `public/CNAME`).
+## How it works
+
+- Each project is a Markdown file in `src/content/projects/`, checked against the schema in `src/content.config.ts`. Jobs, education and skills are in `src/data/profile.ts`.
+- Pages become plain HTML at build time. React is used only on `/playground`.
+- The theme switch, cursor effect and command palette (Cmd+K or Ctrl+K) are plain TypeScript in `src/scripts/`. Press `>` for a small terminal, which loads only then.
+- The palette has its own fuzzy search, in `src/scripts/palette.ts`.
+- The language chart is an SVG drawn during the build. `src/data/github.ts` asks the GitHub API for my public repositories and uses the saved copy in `src/data/github-snapshot.json` if that fails. The same numbers are in a hidden table for screen readers.
+- The cursor, scroll and theme animations are off if you have reduced motion turned on.
+
+## Notes
+
+- There are no automated tests, and `npm run build` does not check types.
+- The chart counts repositories by main language, not lines of code.
+- The playground needs the internet even on a local build, because its editor (Sandpack) loads a bundler from CodeSandbox.
 
 ## License
 
-Code is MIT licensed. Content (text, images, resume) is © Alireza Pakdaman.
+The code is under the MIT License, see `LICENSE`. The texts and photos are not covered by it.
