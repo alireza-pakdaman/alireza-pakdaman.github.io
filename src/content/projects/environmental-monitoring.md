@@ -1,29 +1,27 @@
 ---
 title: 'Environmental Monitoring System'
-tagline: 'C++ system pairing SVD-based analysis with machine learning on sensor data'
+tagline: 'An Arduino sensor station in C++, with SVD and machine learning on its readings'
 year: '2023'
 role: 'Personal project'
-stack: ['C++', 'SVD / linear algebra', 'Machine learning']
+stack: ['C++', 'Arduino', 'Python', 'SVD', 'Machine learning']
 featured: true
-order: 4
+order: 5
 repo: 'https://github.com/alireza-pakdaman/Environmental-Monitoring'
 hue: 25
 ---
 
-An environmental monitoring system written in **C++**, using singular value
-decomposition and machine learning to extract signal from noisy environmental
-sensor data.
+A small sensor station built on an **Arduino Mega**. It measures temperature,
+humidity and light in a room, shows the readings on a display, and sends them
+to a computer.
 
-## Highlights
+## How it works
 
-- **SVD for structure:** decomposing sensor matrices to separate dominant
-  environmental patterns from noise.
-- **ML on top:** models trained on the reduced representations for detection
-  and prediction.
-- **C++ throughout:** memory-conscious numerical code, not a Python wrapper.
-
-This is the project behind the "C++" on my resume: numerical linear algebra
-implemented close to the metal.
-
-<!-- TODO(Alireza): what data/sensors did it monitor? Any results worth quoting?
-     Add a diagram or plot to /src/assets/images if you have one. -->
+- **C++ on the board:** reads a DHT11 temperature and humidity sensor and a
+  light sensor, and sorts the light level into low, medium and high.
+- **A clock module** stamps every reading with the date and time.
+- **A 16-character display** shows the current values.
+- **Python on the computer:** a short script reads each line over USB and adds
+  it to a file.
+- **SVD and machine learning on the readings:** SVD separates the main pattern
+  from the noise, and models are trained on the reduced data. This part is not
+  in the public repository.

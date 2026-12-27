@@ -1,28 +1,27 @@
 ---
 title: 'Stock Forecast App'
-tagline: 'Time-series forecasting on market data with an interactive front end'
+tagline: 'A Flask app that fits a Prophet model to daily prices and charts the forecast'
 year: '2025'
 role: 'Personal project'
-stack: ['Python', 'pandas', 'Time-series ML', 'Streamlit']
+stack: ['Python', 'Flask', 'Prophet', 'Plotly', 'pandas', 'Docker']
 featured: true
-order: 3
+order: 4
 repo: 'https://github.com/alireza-pakdaman/stock-forecast-app'
 hue: 150
 ---
 
-An end-to-end forecasting tool: pull historical market data, engineer features,
-fit time-series models, and serve predictions through an interactive UI.
+Pick a ticker and a horizon, and the app pulls the price history, fits a model
+and draws the forecast.
 
 ## The pipeline
 
-- **Data:** automated retrieval and cleaning of historical price series.
-- **Modeling:** classical and ML-based forecasting, evaluated against naive
-  baselines (the honest test most forecast demos skip).
-- **Interface:** an interactive app where a user picks a ticker and horizon
-  and sees the forecast with its uncertainty.
+- **Data:** daily prices back to 2000 from Yahoo Finance.
+- **Model:** Prophet, for forecasts of 7 to 90 days, drawn as interactive
+  Plotly charts with the uncertainty range.
+- **Indicators:** moving averages, RSI, MACD and Bollinger Bands, computed in
+  pandas.
+- **Reports:** a PDF report and a CSV of the forecast.
+- **Packaging:** Docker and gunicorn, a health-check route, and tests that
+  run the whole way from the download to the forecast.
 
-Built as a learning project in applied ML, so the emphasis is on a clean
-pipeline and honest evaluation, not on beating the market.
-
-<!-- TODO(Alireza): confirm the framework (Streamlit? Flask?), the models used
-     (Prophet? LSTM? ARIMA?), and add a screenshot to /src/assets/images. -->
+A learning project: it shows a clean pipeline, not a way to beat the market.

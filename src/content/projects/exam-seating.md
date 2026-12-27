@@ -1,0 +1,28 @@
+---
+title: 'Exam Seating'
+tagline: 'Gives students exam seats that fit their accommodation, for a university test centre'
+year: '2025–2026'
+role: 'Developer, as part of my job'
+stack: ['Python', 'pandas', 'Flask', 'Excel']
+featured: true
+order: 2
+repo: 'https://github.com/alireza-pakdaman/exam-seating'
+hue: 160
+---
+
+Students who need extra time, a private room or a special desk write their exams
+at the university's test centre. I built the program that works out who sits
+where, and staff there have used it.
+
+## How it works
+
+- **Reads the test list** from Excel or CSV, and recognises the columns even
+  when they are named differently.
+- **Matches each student to a kind of room:** private rooms, workstations,
+  offices, classrooms or open seats, 179 seats in all.
+- **Never books a seat twice** for the same time, and uses it again when a test
+  ends.
+- **Shows the day** on a web page that refreshes every 30 seconds, and saves the
+  schedule as a PDF.
+
+The public repository has the first version, which works without the web page.

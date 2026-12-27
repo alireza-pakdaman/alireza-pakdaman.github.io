@@ -1,6 +1,6 @@
 ---
 title: 'This Website'
-tagline: 'Astro portfolio with view transitions, a live code playground, and a perfect-Lighthouse budget'
+tagline: 'Astro portfolio with view transitions, a command palette and a live code playground'
 year: '2026'
 role: 'Design + build'
 stack: ['Astro', 'TypeScript', 'React', 'View Transitions API', 'GitHub Actions']
@@ -11,14 +11,13 @@ link: 'https://alirezapakdaman.com'
 hue: 222
 ---
 
-This site is itself an engineering case study. The constraint: ship the flashy
-features recruiters remember **without** sacrificing the fundamentals engineers
-check.
+The rule for this site: some playful features, and a page that still loads
+fast.
 
 ## Under the hood
 
-- **Astro islands architecture:** the homepage ships almost zero JavaScript;
-  React loads only on the [playground](/playground) for the live code sandbox.
+- **Astro islands architecture:** the homepage ships about 10 kB of
+  JavaScript (gzipped); React loads only on the [playground](/playground) for the live code sandbox.
 - **Native View Transitions:** project cards morph into their detail pages
   with the browser's View Transitions API. No animation library.
 - **Hand-rolled interaction:** the spring-physics cursor, ⌘K command palette,

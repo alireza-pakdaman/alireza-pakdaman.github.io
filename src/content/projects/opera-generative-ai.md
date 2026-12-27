@@ -17,12 +17,11 @@ puts generative AI on the operatic stage. I built the AI that made it possible.
 
 ## My role
 
-I was the **sole producer, coder, and manager** of the AI production pipeline.
-I worked directly with **Professor Carolyn (Bland) McGregor AM**, Dean of the
-Faculty of Information Technology, and with the **Faculty of Arts & Humanities**
-to integrate AI into the production and elevate the audience experience. The
-work bridged a machine-learning workflow and a live performance under one hard,
-public deadline.
+**Professor Carolyn (Bland) McGregor AM**, Dean of the Faculty of Business and
+Information Technology, selected me as **sole developer** of the generative-AI
+pipeline. I worked with her and with the arts and humanities side of the
+production. The deadline was an opening night: September 2025, at the Regent
+Theatre.
 
 ## What I built
 
@@ -30,13 +29,12 @@ public deadline.
   performers and sound designers could weave into the score.
 - **Generated stage visuals:** AI-generated visual elements projected during
   the performance, responding to the production's themes.
-- **A production-grade pipeline:** models that had to be reliable,
-  art-directable, and fast enough for a live show, not just a notebook demo.
+- **One pipeline for all of it,** from training the models to finished material
+  the production could use.
 
 ## Why it matters
 
-Most ML coursework ends at a validation metric. This work ended in front of a
-live audience, which meant owning the whole thing end to end, from the models
-to the moment the lights came up.
+Coursework ends with a metric. This ended in front of an audience, on a date
+that could not move.
 
 [See the official production page ↗](https://businessandit.ontariotechu.ca/fbit-xo/arts-and-humanities/meladramma-ai1.php)

@@ -5,7 +5,7 @@ year: '2025'
 role: 'Computer vision coursework, taken further'
 stack: ['Python', 'OpenCV', 'NumPy', 'Signal processing']
 featured: true
-order: 2
+order: 3
 repo: 'https://github.com/alireza-pakdaman/hybrid_images'
 hue: 200
 ---
@@ -17,13 +17,11 @@ different one from across the room.
 
 ## How it works
 
-1. Build Gaussian and Laplacian filters from scratch (no black-box calls).
-2. Low-pass one image, high-pass the other.
-3. Align, weight, and sum the frequency bands into a single hybrid.
+1. Keep the low frequencies of one image and the high frequencies of the other.
+2. Line the two up, weight them, and add them into a single hybrid.
+3. Choose between grayscale, luminance and colour modes in a small desktop
+   tool (OpenCV and Tkinter).
 
-The interesting engineering is in the details: kernel size vs. cutoff frequency
-trade-offs, alignment quality, and making the pipeline reusable across image
-pairs.
-
-<!-- TODO(Alireza): add 2-3 result images to /src/assets/images and reference them here;
-     mention the course if you want (e.g. CSCI ____ Computer Vision). -->
+I also tested how GPT-4o reads a dog-and-cat hybrid. In ten forced-choice
+calls it named the close-up image (the cat) eight times and the distant one
+(the dog) twice.

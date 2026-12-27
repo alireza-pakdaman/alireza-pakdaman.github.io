@@ -2,12 +2,12 @@ export const profile = {
   name: 'Alireza Pakdaman',
   headline: 'Software Engineer',
   tagline:
-    'CS undergrad at Ontario Tech building software with a data and generative-AI edge, from C++ analysis pipelines to AI visuals for live opera.',
+    'Data analyst at Ontario Tech University, where I finish my computer science degree in April 2027. I built the generative AI for a live opera and the program that seats students at the test centre.',
   location: 'Greater Toronto Area, Canada',
   email: 'alirezapakdaman23@gmail.com',
   github: 'https://github.com/alireza-pakdaman',
   githubUser: 'alireza-pakdaman',
-  linkedin: 'https://www.linkedin.com/in/alirezapakdaman',
+  linkedin: 'https://www.linkedin.com/in/alireza-pakdaman',
   resume: '/resume.pdf',
   site: 'https://alirezapakdaman.com',
   gradYear: 2027,
@@ -33,8 +33,9 @@ export const experience: Role[] = [
     end: 'Present',
     location: 'Oshawa, ON',
     summary:
-      'Analyze student and financial data and produce data-driven reports for university stakeholders.',
-    tags: ['Statistics', 'EDA', 'Python'],
+      'Write and maintain the Python and R pipelines behind recurring student and financial reports, which staff read in Power BI, Excel or as PDF. Built an exam-seating program for the test centre. Together they save staff more than 20 hours a month.',
+    tags: ['Python', 'R', 'SQL', 'Power BI', 'Excel'],
+    links: [{ label: 'Exam seating', href: '/projects/exam-seating' }],
   },
   {
     org: 'Ontario Tech University',
@@ -43,7 +44,7 @@ export const experience: Role[] = [
     end: 'Oct 2025',
     location: 'Oshawa, ON',
     summary:
-      'Sole producer and developer of the generative-AI pipeline for “Meladramma-AI,” a live opera production. Built GAN and diffusion models for unique vocal textures and AI-generated stage visuals. Worked directly with Professor Carolyn (Bland) McGregor AM, Dean of the Faculty of Information Technology, and with the Faculty of Arts & Humanities to integrate AI into the production and elevate the audience experience.',
+      'Selected by Professor Carolyn (Bland) McGregor AM, Dean of the Faculty of Business and Information Technology, as sole developer of the generative-AI pipeline for “Meladramma-AI.” Built and trained the GAN and diffusion models behind its vocal textures and stage visuals, for a live premiere at the Regent Theatre in September 2025.',
     tags: ['GANs', 'Diffusion models', 'Generative AI'],
     links: [
       {
@@ -70,28 +71,28 @@ export const experience: Role[] = [
   },
   {
     org: 'Dexlab',
-    title: 'Software Developer',
+    title: 'Software Developer (internship)',
     start: 'Sep 2024',
     end: 'Jan 2025',
     location: 'Ontario, Canada',
     summary:
-      'Coding, debugging, and shipping features in a small, fast-moving team.',
-    tags: ['Software engineering'],
+      'Wrote, debugged and shipped features on a small team, across application and network-security work.',
+    tags: ['Software engineering', 'Network security'],
   },
   {
-    org: 'nordvern',
-    title: 'IT Specialist',
+    org: 'Nordvern International',
+    title: 'IT Web Development & Azure Cloud',
     start: 'May 2023',
     end: 'Jan 2025',
     location: 'Toronto, ON',
     summary:
-      'Kept systems running for a downtown Toronto office, covering troubleshooting, infrastructure, and technical support. Recognized as Employee of the Year.',
-    tags: ['IT', 'Support'],
+      'Built the company website and its hosting and deployment. Ran the Azure environment and servers, wrote the SQL reporting used day to day, and set up backup, recovery and access controls. Employee of the Year.',
+    tags: ['Azure', 'SQL', 'Linux', 'DNS / TLS'],
     links: [{ label: 'Certificate of Excellence', href: '/certificates/nordvern-employee-of-the-year.jpg' }],
   },
   {
     org: 'Alphesda Interactive',
-    title: 'Web Developer',
+    title: 'Web Developer (internship)',
     start: 'May 2022',
     end: 'Sep 2022',
     location: 'Melbourne, Australia (remote)',
@@ -104,7 +105,7 @@ export const education = {
   school: 'Ontario Tech University',
   degree: 'BSc (Hons) Computer Science',
   start: 'Sep 2022',
-  end: 'Jun 2027 (expected)',
+  end: 'Apr 2027 (expected)',
 };
 
 export const certifications: { label: string; href?: string }[] = [
@@ -131,11 +132,11 @@ export const certifications: { label: string; href?: string }[] = [
 ];
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: 'Languages', items: ['C++', 'Python', 'TypeScript', 'JavaScript', 'R', 'SQL'] },
+  { group: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'C++', 'TypeScript', 'JavaScript'] },
   {
     group: 'Data & AI',
-    items: ['Statistical analysis', 'Machine learning', 'GANs & diffusion models', 'pandas', 'NumPy', 'Jupyter'],
+    items: ['ETL pipelines', 'pandas', 'NumPy', 'Excel', 'Power BI', 'Tableau', 'PyTorch', 'TensorFlow', 'GANs & diffusion models', 'OpenCV', 'Jupyter'],
   },
-  { group: 'Web', items: ['React', 'Astro', 'Node.js', 'HTML/CSS', 'REST APIs'] },
-  { group: 'Tools', items: ['Git & GitHub', 'Linux', 'VS Code', 'Azure (learning)'] },
+  { group: 'Web', items: ['React', 'Astro', 'Flask', 'Node.js', 'HTML/CSS', 'REST APIs'] },
+  { group: 'Cloud & tools', items: ['Microsoft Azure', 'AWS', 'Docker', 'Linux', 'PostgreSQL', 'Git & GitHub'] },
 ];
