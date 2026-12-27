@@ -74,11 +74,15 @@ function buildCommands(): Cmd[] {
       group: 'Actions',
       keywords: 'contact mail',
       run: async () => {
-        close();
         try {
           await navigator.clipboard.writeText(data.email);
           announce('Email copied to clipboard');
+          const row = document.getElementById(`cmdk-opt-${filtered.findIndex((c) => c.id === 'email')}`);
+          if (row) row.textContent = `Copied: ${data.email}`;
+          // A palette that was opened again in the meantime has new rows and stays open.
+          setTimeout(() => row?.isConnected && close(), 1200);
         } catch {
+          close();
           location.href = `mailto:${data.email}`;
         }
       },

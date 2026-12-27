@@ -85,7 +85,10 @@ async function run(raw: string) {
       print('Currently: Data Analyst @ Ontario Tech University.');
       break;
     case 'projects':
-      data.projects.forEach((p) => print(`  ${p.slug.padEnd(26)} ${p.tagline}`));
+      data.projects.forEach((p) => {
+        print(p.slug, 'term-ok');
+        print(p.tagline, 'term-sub');
+      });
       print('open one with: open <slug>');
       break;
     case 'open': {

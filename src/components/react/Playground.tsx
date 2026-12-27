@@ -19,8 +19,8 @@ export default function App() {
       </MagneticButton>
 
       <div className="row">
-        <StatCard label="Lighthouse" value={100} suffix="/100" theme="dark" />
-        <StatCard label="Island JS" value={2.1} suffix=" kB" theme="light" />
+        <StatCard theme="dark" label="Lighthouse" value={100} suffix="/100" />
+        <StatCard theme="light" label="Home page JS" value={10} suffix=" kB" />
       </div>
     </div>
   );
@@ -116,7 +116,11 @@ export default function StatCard({
 }
 `;
 
-const STYLES = `.stage {
+const STYLES = `body {
+  margin: 0;
+}
+
+.stage {
   min-height: 100vh;
   display: flex;
   flex-direction: column;

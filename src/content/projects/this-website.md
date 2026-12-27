@@ -7,7 +7,6 @@ stack: ['Astro', 'TypeScript', 'React', 'View Transitions API', 'GitHub Actions'
 featured: true
 order: 7
 repo: 'https://github.com/alireza-pakdaman/alireza-pakdaman.github.io'
-link: 'https://alirezapakdaman.com'
 hue: 222
 poster: '../../assets/images/this-website.webp'
 posterAlt: 'The home page of this site, halfway through switching from light to dark'
@@ -23,9 +22,9 @@ fast.
   JavaScript (gzipped); React loads only on the [playground](/playground/) for the live code sandbox.
 - **Native View Transitions:** project cards morph into their detail pages
   with the browser's View Transitions API. No animation library.
-- **Hand-rolled interaction:** the spring-physics cursor, ⌘K command palette,
-  and the terminal (type `>` anywhere) are small vanilla TypeScript modules,
-  written from scratch.
+- **Hand-rolled interaction:** the spring-physics cursor, the command palette
+  (⌘K, or Ctrl K on Windows) and the terminal (type `>` anywhere) are small
+  vanilla TypeScript modules, written from scratch.
 - **Theatrical dark mode:** the theme toggle sweeps a `clip-path` circle from
   your click point using the same View Transitions API.
 - **Accessibility as a feature:** full keyboard navigation, visible focus
