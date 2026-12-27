@@ -25,4 +25,5 @@ where, and staff there have used it.
 - **Shows the day** on a web page that refreshes every 30 seconds, and saves the
   schedule as a PDF.
 
-The public repository has the first version, which works without the web page.
+The public repository has the first version: fixed column names, 169 seats, no
+web page and no PDF.
