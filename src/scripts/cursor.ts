@@ -1,6 +1,6 @@
 /**
  * Custom cursor: a dot that tracks the pointer 1:1 and a ring that follows on
- * a spring. The native cursor is never hidden — this is an accent, not a
+ * a spring. The native cursor is never hidden: this is an accent, not a
  * replacement. Interactive elements grow the ring; elements marked
  * [data-magnetic] are gently pulled toward the pointer (≤ 6px).
  *

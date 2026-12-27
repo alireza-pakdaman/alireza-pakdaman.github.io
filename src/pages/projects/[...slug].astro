@@ -27,7 +27,7 @@ const { Content } = await render(project);
 const { title, tagline, year, role, stack, repo, link, linkLabel, hue, order, poster, posterAlt } = project.data;
 ---
 
-<Base title={`${title} — Alireza Pakdaman`} description={tagline} ogSlug={`projects/${project.id}`}>
+<Base title={`${title} | Alireza Pakdaman`} description={tagline} ogSlug={`projects/${project.id}`}>
   <article class="project container" style={`--hue: ${hue}`}>
     <p class="backlink"><a href="/#projects">← All projects</a></p>
 

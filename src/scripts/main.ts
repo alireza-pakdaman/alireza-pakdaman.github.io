@@ -11,7 +11,7 @@ function isEditable(t: EventTarget | null): boolean {
   return t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName);
 }
 
-// Terminal is a lazy chunk — nothing loads until someone actually asks for it.
+// Terminal is a lazy chunk: nothing loads until someone actually asks for it.
 async function openTerminal() {
   const mod = await import('./terminal');
   mod.openTerminal();
