@@ -10,4 +10,11 @@ export default defineConfig({
   build: {
     inlineStylesheets: 'auto',
   },
+  vite: {
+    build: {
+      // The build adds the prefixes that these browsers still need, such as
+      // -webkit-backdrop-filter for Safari before 18.
+      cssTarget: ['chrome111', 'edge111', 'firefox114', 'safari16.4', 'ios16.4'],
+    },
+  },
 });

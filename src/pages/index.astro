@@ -45,12 +45,17 @@ const jsonLd = {
   <!-- ============================================================ hero -->
   <section class="hero container" aria-label="Introduction">
     <div class="hero-copy">
-      <p class="mono-label">software developer · greater toronto area</p>
+      <p class="mono-label">
+        <span class="line-part">software developer</span><span class="line-sep"> · </span><span class="line-part">greater toronto area</span>
+      </p>
       <h1 class="hero-name">Alireza<br />Pakdaman</h1>
       <p class="hero-tagline">{profile.tagline}</p>
       <p class="hero-status">
         <span class="status-dot" aria-hidden="true"></span>
-        Open to new-grad roles and internships · full-time from May 2027
+        <span>
+          <span class="line-part">Open to new-grad roles and internships</span><span class="line-sep"> · </span><span
+            class="line-part">full-time from May 2027</span>
+        </span>
       </p>
       <div class="hero-actions">
         <a class="btn" href="#projects" data-magnetic>View projects</a>
@@ -308,9 +313,20 @@ const jsonLd = {
   }
 
   @media (max-width: 480px) {
-    /* The links need two lines here, and a dot would hang at the end of the first. */
-    .hero-contact span {
+    /* These need two lines here, and a dot would hang at the end of the first. */
+    .hero-contact span,
+    .line-sep {
       display: none;
+    }
+
+    .line-part {
+      display: block;
+    }
+
+    .hero-status {
+      gap: 0.45rem;
+      padding-inline: 0.75rem;
+      font-size: 0.76rem;
     }
   }
 

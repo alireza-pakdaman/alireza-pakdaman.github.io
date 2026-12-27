@@ -75,6 +75,7 @@ const siteData = {
             t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           }
           document.documentElement.dataset.theme = t;
+          document.documentElement.dataset.keys = /Mac|iP(hone|ad|od)/.test(navigator.platform) ? 'mac' : 'pc';
         };
         apply();
         document.addEventListener('astro:after-swap', apply);
@@ -99,8 +100,9 @@ const siteData = {
           <li><a href="/playground/">Playground</a></li>
         </ul>
         <div class="nav-actions">
-          <button class="palette-btn" type="button" aria-label="⌘K Open the command palette">
-            <kbd>⌘K</kbd>
+          <button class="palette-btn" type="button">
+            <kbd><span class="key-mac">⌘K</span><span class="key-pc">Ctrl K</span></kbd>
+            <span class="visually-hidden">Open the command palette</span>
           </button>
           <button class="theme-toggle" type="button" aria-label="Toggle color theme">
             <svg class="icon-sun" aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -136,7 +138,7 @@ const siteData = {
           <button class="terminal-btn" type="button">
             <span class="term-glyph" aria-hidden="true">&gt;_</span> open terminal
           </button>
-          <span class="footer-kbd" aria-hidden="true">or press <kbd>&gt;</kbd> · <kbd>⌘K</kbd> to navigate</span>
+          <span class="footer-kbd" aria-hidden="true">or press <kbd>&gt;</kbd> · <kbd><span class="key-mac">⌘K</span><span class="key-pc">Ctrl K</span></kbd> to navigate</span>
         </p>
       </div>
       <div class="container footer-fineprint">
@@ -192,7 +194,6 @@ const siteData = {
     z-index: 100;
     background: color-mix(in srgb, var(--bg) 82%, transparent);
     backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
   }
 
@@ -384,6 +385,22 @@ const siteData = {
   .footer-kbd {
     color: var(--ink-3-solid);
     font-size: 0.75rem;
+  }
+
+  .key-pc,
+  [data-keys='pc'] .key-mac {
+    display: none;
+  }
+
+  [data-keys='pc'] .key-pc {
+    display: inline;
+  }
+
+  /* A touch screen has no keys to press. */
+  @media (hover: none) and (pointer: coarse) {
+    .footer-kbd {
+      display: none;
+    }
   }
 
   .footer-fineprint {
