@@ -4,15 +4,11 @@ import { OGImageRoute } from 'astro-og-canvas';
 const projects = await getCollection('projects');
 
 const pages: Record<string, { title: string; description: string }> = {
-  site: {
-    title: 'Alireza Pakdaman',
-    description: 'Software developer · CS at Ontario Tech, April 2027 · Python, TypeScript, SQL',
-  },
   playground: {
     title: 'Component Playground',
     description: 'Live, editable code. Components from this site running in your browser',
   },
-  // Projects with a poster have their own picture in public/og/projects.
+  // The home page and the projects with a poster have their own pictures in public/og.
   ...Object.fromEntries(
     projects
       .filter((p) => !p.data.poster)
