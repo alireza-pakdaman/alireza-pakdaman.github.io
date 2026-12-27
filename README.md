@@ -21,13 +21,13 @@ Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site 
 - Pages become plain HTML at build time. React is used only on `/playground`.
 - The theme switch, cursor effect and command palette (Cmd+K or Ctrl+K) are plain TypeScript in `src/scripts/`. Press `>` for a small terminal, which loads only then.
 - The palette has its own fuzzy search, in `src/scripts/palette.ts`.
-- The language chart is an SVG drawn during the build. `src/data/github.ts` asks the GitHub API for my public repositories and uses the saved copy in `src/data/github-snapshot.json` if that fails. The same numbers are in a hidden table for screen readers.
-- The cursor, scroll and theme animations are off if you have reduced motion turned on.
+- The language chart is an SVG drawn during the build. `src/data/github.ts` asks the GitHub API for my public repositories and their languages, and uses the saved copy in `src/data/github-snapshot.json` if that fails. The same numbers are in a hidden table for screen readers.
+- The cursor and theme animations are off if you have reduced motion turned on.
 
 ## Notes
 
 - There are no automated tests, and `npm run build` does not check types.
-- The chart counts repositories by main language, not lines of code.
+- The chart counts how much code each language has, in bytes. Jupyter notebooks are left out, because most of their size is saved output.
 - The playground needs the internet even on a local build, because its editor (Sandpack) loads a bundler from CodeSandbox.
 
 ## License

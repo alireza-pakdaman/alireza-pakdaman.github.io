@@ -84,13 +84,18 @@ async function run(raw: string) {
       print('CS @ Ontario Tech (April 2027). Data pipelines, Python, generative AI.');
       print('Currently: Data Analyst @ Ontario Tech University.');
       break;
-    case 'projects':
+    case 'projects': {
+      const out = el<HTMLDivElement>('term-out');
+      const typed = out?.lastElementChild as HTMLElement | null | undefined;
       data.projects.forEach((p) => {
         print(p.slug, 'term-ok');
         print(p.tagline, 'term-sub');
       });
       print('open one with: open <slug>');
+      // The list is longer than the window, so show its start.
+      if (out && typed) out.scrollTop = typed.offsetTop - out.offsetTop;
       break;
+    }
     case 'open': {
       const p = arg ? data.projects.find((x) => x.slug === arg || x.slug.startsWith(arg)) : undefined;
       if (p) {

@@ -76,11 +76,14 @@ function buildCommands(): Cmd[] {
       run: async () => {
         try {
           await navigator.clipboard.writeText(data.email);
-          announce('Email copied to clipboard');
           const row = document.getElementById(`cmdk-opt-${filtered.findIndex((c) => c.id === 'email')}`);
           if (row) row.textContent = `Copied: ${data.email}`;
-          // A palette that was opened again in the meantime has new rows and stays open.
-          setTimeout(() => row?.isConnected && close(), 1200);
+          setTimeout(() => {
+            // A palette that was opened again in the meantime has new rows and stays open.
+            if (row?.isConnected) close();
+            // Screen readers skip the page behind an open dialog, so this comes after closing.
+            announce('Email copied to clipboard');
+          }, 1200);
         } catch {
           close();
           location.href = `mailto:${data.email}`;
