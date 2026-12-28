@@ -21,7 +21,7 @@ Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site 
 - Pages become plain HTML at build time. React is used only on `/playground`.
 - The theme switch, cursor effect and command palette (Cmd+K or Ctrl+K) are plain TypeScript in `src/scripts/`. Press `>` for a small terminal, which loads only then.
 - The palette has its own fuzzy search, in `src/scripts/palette.ts`.
-- The language chart is an SVG drawn during the build. `src/data/github.ts` asks the GitHub API for my public repositories and their languages, and uses the saved copy in `src/data/github-snapshot.json` if that fails. The same numbers are in a hidden table for screen readers.
+- The language chart is plain HTML, made during the build. `src/data/github.ts` asks the GitHub API for my public repositories and their languages, and uses the saved copy in `src/data/github-snapshot.json` if that fails. The same numbers are in a hidden table for screen readers.
 - The cursor and theme animations are off if you have reduced motion turned on.
 
 ## Notes
