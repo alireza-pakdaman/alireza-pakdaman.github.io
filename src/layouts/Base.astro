@@ -82,7 +82,8 @@ const siteData = {
       })();
     </script>
 
-    <ClientRouter />
+    {/* The playground's editor writes its styles into the page once, and the router would remove them on the way out. */}
+    {ogSlug !== 'playground' && <ClientRouter />}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
