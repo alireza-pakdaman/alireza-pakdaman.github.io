@@ -29,7 +29,7 @@ likely to be delayed, for any hour of the next seven days.
 - **Map:** React and TypeScript draw every route. Two sliders answer "what if it
   snows?" right in the browser.
 - **Operations:** Docker Compose starts everything with one command. GitHub
-  Actions runs the tests and publishes a new forecast every six hours. The
+  Actions runs the tests and publishes a new forecast a few times a day. The
   public page has no server: it reads the saved answers of the Flask API from
   GitHub Pages.
 
